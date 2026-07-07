@@ -1,0 +1,1777 @@
+[01:04:43]   [MODE] IMMEDIATE — running pipeline now
+[01:04:43] ════════════════════════════════════════════════════════════
+[01:04:43]   PIPELINE RUN  —  Monday, 01 Jun 2026  01:04 IST
+[01:04:43] ════════════════════════════════════════════════════════════
+[01:05:23]   [INIT] All modules loaded ✅
+[01:05:23] ════════════════════════════════════════════════════════════
+[01:05:23]   STEP 1 — STOCK SCANNER
+[01:05:23] ════════════════════════════════════════════════════════════
+[01:08:52]   [SCANNER] Selected: ['MOTHERSON', 'ABFRL', 'NAUKRI']
+[01:08:52] ════════════════════════════════════════════════════════════
+[01:08:52]   STEP 2 — FII / PCR / GIFT NIFTY
+[01:08:52] ════════════════════════════════════════════════════════════
+[01:09:03]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[01:09:03] ════════════════════════════════════════════════════════════
+[01:09:03]   PROCESSING — MOTHERSON
+[01:09:03] ════════════════════════════════════════════════════════════
+[01:09:03]   [IND] Computing indicators for MOTHERSON...
+[01:09:03]   [REGIME] Detecting regime...
+[01:09:04]   [LSTM] Running prediction...
+[01:09:04]   [LSTM] Failed: Requested the deserialization of a `Lambda` layer whose `function` is a Python lambda. This carries a potential risk of arbitrary code execution and thus it is disallowed by default. If you trust the source of the artifact, you can override this error by passing `safe_mode=False` to the loading function, or calling `keras.config.enable_unsafe_deserialization(). — neutral
+[01:09:04]   [XGB] Running prediction...
+[01:09:05]   [SENT] Fetching news sentiment...
+[01:09:06]   [ENSEMBLE] Scoring...
+[01:09:06]   [RESULT] MOTHERSON → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[01:09:06] ════════════════════════════════════════════════════════════
+[01:09:06]   PROCESSING — ABFRL
+[01:09:06] ════════════════════════════════════════════════════════════
+[01:09:06]   [IND] Computing indicators for ABFRL...
+[01:09:06]   [REGIME] Detecting regime...
+[01:09:07]   [LSTM] Running prediction...
+[01:09:07]   [LSTM] Failed: Requested the deserialization of a `Lambda` layer whose `function` is a Python lambda. This carries a potential risk of arbitrary code execution and thus it is disallowed by default. If you trust the source of the artifact, you can override this error by passing `safe_mode=False` to the loading function, or calling `keras.config.enable_unsafe_deserialization(). — neutral
+[01:09:07]   [XGB] Running prediction...
+[01:09:07]   [SENT] Fetching news sentiment...
+[01:09:09]   [ENSEMBLE] Scoring...
+[01:09:09]   [RESULT] ABFRL → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[01:09:09] ════════════════════════════════════════════════════════════
+[01:09:09]   PROCESSING — NAUKRI
+[01:09:09] ════════════════════════════════════════════════════════════
+[01:09:09]   [IND] Computing indicators for NAUKRI...
+[01:09:09]   [REGIME] Detecting regime...
+[01:09:09]   [LSTM] Running prediction...
+[01:09:09]   [LSTM] Failed: Requested the deserialization of a `Lambda` layer whose `function` is a Python lambda. This carries a potential risk of arbitrary code execution and thus it is disallowed by default. If you trust the source of the artifact, you can override this error by passing `safe_mode=False` to the loading function, or calling `keras.config.enable_unsafe_deserialization(). — neutral
+[01:09:09]   [XGB] Running prediction...
+[01:09:10]   [SENT] Fetching news sentiment...
+[01:09:11]   [ENSEMBLE] Scoring...
+[01:09:11]   [RESULT] NAUKRI → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[01:09:11] ════════════════════════════════════════════════════════════
+[01:09:11]   STEP 9 — EMAIL
+[01:09:11] ════════════════════════════════════════════════════════════
+[01:09:11]   [EMAIL] Sending NO TRADE — MOTHERSON: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | ABFRL: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | NAUKRI: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile)
+[01:09:13]   ────────────────────────────────────────────────────────
+[01:09:13]   [DONE] Pipeline complete. 0 signal(s) fired.
+[01:09:13]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[01:09:13]   ────────────────────────────────────────────────────────
+[12:38:41]   [MODE] IMMEDIATE — running pipeline now
+[12:38:41] ════════════════════════════════════════════════════════════
+[12:38:41]   PIPELINE RUN  —  Monday, 01 Jun 2026  12:38 IST
+[12:38:41] ════════════════════════════════════════════════════════════
+[12:38:57]   [INIT] All modules loaded ✅
+[12:38:57] ════════════════════════════════════════════════════════════
+[12:38:57]   STEP 1 — STOCK SCANNER
+[12:38:57] ════════════════════════════════════════════════════════════
+[12:42:52]   [SCANNER] Selected: ['MOTHERSON', 'ABFRL', 'NAUKRI']
+[12:42:52] ════════════════════════════════════════════════════════════
+[12:42:52]   STEP 2 — FII / PCR / GIFT NIFTY
+[12:42:52] ════════════════════════════════════════════════════════════
+[12:43:02]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[12:43:02] ════════════════════════════════════════════════════════════
+[12:43:02]   PROCESSING — MOTHERSON
+[12:43:02] ════════════════════════════════════════════════════════════
+[12:43:02]   [IND] Computing indicators for MOTHERSON...
+[12:43:03]   [REGIME] Detecting regime...
+[12:43:04]   [LSTM] Running prediction...
+[12:43:04]   [LSTM] Failed: Requested the deserialization of a `Lambda` layer whose `function` is a Python lambda. This carries a potential risk of arbitrary code execution and thus it is disallowed by default. If you trust the source of the artifact, you can override this error by passing `safe_mode=False` to the loading function, or calling `keras.config.enable_unsafe_deserialization(). — neutral
+[12:43:04]   [XGB] Running prediction...
+[12:43:04]   [SENT] Fetching news sentiment...
+[12:43:06]   [ENSEMBLE] Scoring...
+[12:43:06]   [RESULT] MOTHERSON → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[12:43:06] ════════════════════════════════════════════════════════════
+[12:43:06]   PROCESSING — ABFRL
+[12:43:06] ════════════════════════════════════════════════════════════
+[12:43:06]   [IND] Computing indicators for ABFRL...
+[12:43:06]   [REGIME] Detecting regime...
+[12:43:07]   [LSTM] Running prediction...
+[12:43:07]   [LSTM] Failed: Requested the deserialization of a `Lambda` layer whose `function` is a Python lambda. This carries a potential risk of arbitrary code execution and thus it is disallowed by default. If you trust the source of the artifact, you can override this error by passing `safe_mode=False` to the loading function, or calling `keras.config.enable_unsafe_deserialization(). — neutral
+[12:43:07]   [XGB] Running prediction...
+[12:43:07]   [SENT] Fetching news sentiment...
+[12:43:09]   [ENSEMBLE] Scoring...
+[12:43:09]   [RESULT] ABFRL → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[12:43:09] ════════════════════════════════════════════════════════════
+[12:43:09]   PROCESSING — NAUKRI
+[12:43:09] ════════════════════════════════════════════════════════════
+[12:43:09]   [IND] Computing indicators for NAUKRI...
+[12:43:09]   [REGIME] Detecting regime...
+[12:43:09]   [LSTM] Running prediction...
+[12:43:09]   [LSTM] Failed: Requested the deserialization of a `Lambda` layer whose `function` is a Python lambda. This carries a potential risk of arbitrary code execution and thus it is disallowed by default. If you trust the source of the artifact, you can override this error by passing `safe_mode=False` to the loading function, or calling `keras.config.enable_unsafe_deserialization(). — neutral
+[12:43:09]   [XGB] Running prediction...
+[12:43:10]   [SENT] Fetching news sentiment...
+[12:43:11]   [ENSEMBLE] Scoring...
+[12:43:11]   [RESULT] NAUKRI → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[12:43:11] ════════════════════════════════════════════════════════════
+[12:43:11]   STEP 9 — EMAIL
+[12:43:11] ════════════════════════════════════════════════════════════
+[12:43:11]   [EMAIL] Sending NO TRADE — MOTHERSON: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | ABFRL: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | NAUKRI: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile)
+[12:43:13]   ────────────────────────────────────────────────────────
+[12:43:13]   [DONE] Pipeline complete. 0 signal(s) fired.
+[12:43:13]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[12:43:13]   ────────────────────────────────────────────────────────
+[13:32:13]   [MODE] IMMEDIATE — running pipeline now
+[13:32:13]   [MODE] Forced symbol: HDFCBANK
+[13:32:13] ════════════════════════════════════════════════════════════
+[13:32:13]   PIPELINE RUN  —  Monday, 01 Jun 2026  13:32 IST
+[13:32:13] ════════════════════════════════════════════════════════════
+[13:32:20]   [INIT] All modules loaded ✅
+[13:32:20] ════════════════════════════════════════════════════════════
+[13:32:20]   STEP 1 — STOCK SCANNER
+[13:32:20] ════════════════════════════════════════════════════════════
+[13:32:21]   [ERROR] Scanner failed: float() argument must be a string or a real number, not 'Series'
+[13:36:38]   [MODE] IMMEDIATE — running pipeline now
+[13:36:38]   [MODE] Forced symbol: HDFCBANK
+[13:36:38] ════════════════════════════════════════════════════════════
+[13:36:38]   PIPELINE RUN  —  Monday, 01 Jun 2026  13:36 IST
+[13:36:38] ════════════════════════════════════════════════════════════
+[13:36:46]   [INIT] All modules loaded ✅
+[13:36:46] ════════════════════════════════════════════════════════════
+[13:36:46]   STEP 1 — STOCK SCANNER
+[13:36:46] ════════════════════════════════════════════════════════════
+[13:36:47]   [SCANNER] Forced symbol: HDFCBANK
+[13:36:47]   [SCANNER] Selected: ['HDFCBANK']
+[13:36:47] ════════════════════════════════════════════════════════════
+[13:36:47]   STEP 2 — FII / PCR / GIFT NIFTY
+[13:36:47] ════════════════════════════════════════════════════════════
+[13:36:57]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[13:36:57] ════════════════════════════════════════════════════════════
+[13:36:57]   PROCESSING — HDFCBANK
+[13:36:57] ════════════════════════════════════════════════════════════
+[13:36:57]   [IND] Computing indicators for HDFCBANK...
+[13:36:57]   [REGIME] Detecting regime...
+[13:36:58]   [LSTM] Running prediction...
+[13:36:58]   [LSTM] Failed: Requested the deserialization of a `Lambda` layer whose `function` is a Python lambda. This carries a potential risk of arbitrary code execution and thus it is disallowed by default. If you trust the source of the artifact, you can override this error by passing `safe_mode=False` to the loading function, or calling `keras.config.enable_unsafe_deserialization(). — neutral
+[13:36:58]   [XGB] Running prediction...
+[13:36:58]   [SENT] Fetching news sentiment...
+[13:37:04]   [ENSEMBLE] Scoring...
+[13:37:04]   [RESULT] HDFCBANK → NO FIRE ❌ | Confidence=54.0% | Direction=DOWN 📉
+[13:37:04] ════════════════════════════════════════════════════════════
+[13:37:04]   STEP 9 — EMAIL
+[13:37:04] ════════════════════════════════════════════════════════════
+[13:37:04]   [EMAIL] Sending NO TRADE — HDFCBANK: Confidence ≥ 72%
+[13:37:05]   ────────────────────────────────────────────────────────
+[13:37:05]   [DONE] Pipeline complete. 0 signal(s) fired.
+[13:37:05]   [LOG]  Saved to C:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[13:37:05]   ────────────────────────────────────────────────────────
+[14:11:38]   [MODE] IMMEDIATE — running pipeline now
+[14:11:38] ════════════════════════════════════════════════════════════
+[14:11:38]   PIPELINE RUN  —  Monday, 01 Jun 2026  14:11 IST
+[14:11:38] ════════════════════════════════════════════════════════════
+[14:12:10]   [INIT] All modules loaded ✅
+[14:12:10] ════════════════════════════════════════════════════════════
+[14:12:10]   STEP 1 — STOCK SCANNER
+[14:12:10] ════════════════════════════════════════════════════════════
+[14:15:59]   [SCANNER] Selected: ['MOTHERSON', 'ABFRL', 'NAUKRI']
+[14:15:59] ════════════════════════════════════════════════════════════
+[14:15:59]   STEP 2 — FII / PCR / GIFT NIFTY
+[14:15:59] ════════════════════════════════════════════════════════════
+[14:16:47]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[14:16:47] ════════════════════════════════════════════════════════════
+[14:16:47]   PROCESSING — MOTHERSON
+[14:16:47] ════════════════════════════════════════════════════════════
+[14:16:47]   [IND] Computing indicators for MOTHERSON...
+[14:16:49]   [REGIME] Detecting regime...
+[14:16:54]   [LSTM] Running prediction...
+[14:16:55]   [LSTM] Failed: Exception encountered when calling Lambda.call().
+
+[1mWe could not automatically infer the shape of the Lambda's output. Please specify the `output_shape` argument for this Lambda layer.[0m
+
+Arguments received by Lambda.call():
+  • args=('<KerasTensor shape=(None, 60, 64), dtype=float32, sparse=False, ragged=False, name=keras_tensor_14>',)
+  • kwargs={'mask': 'None'} — neutral
+[14:16:55]   [XGB] Running prediction...
+[14:16:56]   [SENT] Fetching news sentiment...
+[14:16:59]   [ENSEMBLE] Scoring...
+[14:16:59]   [RESULT] MOTHERSON → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[14:16:59] ════════════════════════════════════════════════════════════
+[14:16:59]   PROCESSING — ABFRL
+[14:16:59] ════════════════════════════════════════════════════════════
+[14:16:59]   [IND] Computing indicators for ABFRL...
+[14:16:59]   [REGIME] Detecting regime...
+[14:17:04]   [LSTM] Running prediction...
+[14:17:04]   [LSTM] Failed: Exception encountered when calling Lambda.call().
+
+[1mWe could not automatically infer the shape of the Lambda's output. Please specify the `output_shape` argument for this Lambda layer.[0m
+
+Arguments received by Lambda.call():
+  • args=('<KerasTensor shape=(None, 60, 64), dtype=float32, sparse=False, ragged=False, name=keras_tensor_31>',)
+  • kwargs={'mask': 'None'} — neutral
+[14:17:04]   [XGB] Running prediction...
+[14:17:04]   [SENT] Fetching news sentiment...
+[14:17:06]   [ENSEMBLE] Scoring...
+[14:17:06]   [RESULT] ABFRL → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[14:17:06] ════════════════════════════════════════════════════════════
+[14:17:06]   PROCESSING — NAUKRI
+[14:17:06] ════════════════════════════════════════════════════════════
+[14:17:06]   [IND] Computing indicators for NAUKRI...
+[14:17:06]   [REGIME] Detecting regime...
+[14:17:11]   [LSTM] Running prediction...
+[14:17:11]   [LSTM] Failed: Exception encountered when calling Lambda.call().
+
+[1mWe could not automatically infer the shape of the Lambda's output. Please specify the `output_shape` argument for this Lambda layer.[0m
+
+Arguments received by Lambda.call():
+  • args=('<KerasTensor shape=(None, 60, 64), dtype=float32, sparse=False, ragged=False, name=keras_tensor_48>',)
+  • kwargs={'mask': 'None'} — neutral
+[14:17:11]   [XGB] Running prediction...
+[14:17:11]   [SENT] Fetching news sentiment...
+[14:17:14]   [ENSEMBLE] Scoring...
+[14:17:14]   [RESULT] NAUKRI → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[14:17:14] ════════════════════════════════════════════════════════════
+[14:17:14]   STEP 9 — EMAIL
+[14:17:14] ════════════════════════════════════════════════════════════
+[14:17:14]   [EMAIL] Sending NO TRADE — MOTHERSON: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | ABFRL: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | NAUKRI: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile)
+[14:17:20]   ────────────────────────────────────────────────────────
+[14:17:20]   [DONE] Pipeline complete. 0 signal(s) fired.
+[14:17:20]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[14:17:20]   ────────────────────────────────────────────────────────
+[14:19:26]   [MODE] IMMEDIATE — running pipeline now
+[14:19:26]   [MODE] Forced symbol: HDFCBANK
+[14:19:26] ════════════════════════════════════════════════════════════
+[14:19:26]   PIPELINE RUN  —  Monday, 01 Jun 2026  14:19 IST
+[14:19:26] ════════════════════════════════════════════════════════════
+[14:19:31]   [INIT] All modules loaded ✅
+[14:19:31] ════════════════════════════════════════════════════════════
+[14:19:31]   STEP 1 — STOCK SCANNER
+[14:19:31] ════════════════════════════════════════════════════════════
+[14:19:32]   [SCANNER] Forced symbol: HDFCBANK
+[14:19:32]   [SCANNER] Selected: ['HDFCBANK']
+[14:19:32] ════════════════════════════════════════════════════════════
+[14:19:32]   STEP 2 — FII / PCR / GIFT NIFTY
+[14:19:32] ════════════════════════════════════════════════════════════
+[14:19:40]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[14:19:40] ════════════════════════════════════════════════════════════
+[14:19:40]   PROCESSING — HDFCBANK
+[14:19:40] ════════════════════════════════════════════════════════════
+[14:19:40]   [IND] Computing indicators for HDFCBANK...
+[14:19:40]   [REGIME] Detecting regime...
+[14:19:41]   [LSTM] Running prediction...
+[14:19:41]   [LSTM] Failed: Exception encountered when calling Lambda.call().
+
+[1mWe could not automatically infer the shape of the Lambda's output. Please specify the `output_shape` argument for this Lambda layer.[0m
+
+Arguments received by Lambda.call():
+  • args=('<KerasTensor shape=(None, 60, 64), dtype=float32, sparse=False, ragged=False, name=keras_tensor_14>',)
+  • kwargs={'mask': 'None'} — neutral
+[14:19:41]   [XGB] Running prediction...
+[14:19:42]   [SENT] Fetching news sentiment...
+[14:19:44]   [ENSEMBLE] Scoring...
+[14:19:44]   [RESULT] HDFCBANK → NO FIRE ❌ | Confidence=54.4% | Direction=DOWN 📉
+[14:19:44] ════════════════════════════════════════════════════════════
+[14:19:44]   STEP 9 — EMAIL
+[14:19:44] ════════════════════════════════════════════════════════════
+[14:19:44]   [EMAIL] Sending NO TRADE — HDFCBANK: Confidence ≥ 72%
+[14:19:47]   ────────────────────────────────────────────────────────
+[14:19:47]   [DONE] Pipeline complete. 0 signal(s) fired.
+[14:19:47]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[14:19:47]   ────────────────────────────────────────────────────────
+[14:43:39]   [MODE] IMMEDIATE — running pipeline now
+[14:43:39] ════════════════════════════════════════════════════════════
+[14:43:39]   PIPELINE RUN  —  Monday, 01 Jun 2026  14:43 IST
+[14:43:39] ════════════════════════════════════════════════════════════
+[14:43:46]   [MODE] IMMEDIATE — running pipeline now
+[14:43:46]   [MODE] Forced symbol: HDFCBANK
+[14:43:46] ════════════════════════════════════════════════════════════
+[14:43:46]   PIPELINE RUN  —  Monday, 01 Jun 2026  14:43 IST
+[14:43:46] ════════════════════════════════════════════════════════════
+[14:43:58]   [INIT] All modules loaded ✅
+[14:43:58] ════════════════════════════════════════════════════════════
+[14:43:58]   STEP 1 — STOCK SCANNER
+[14:43:58] ════════════════════════════════════════════════════════════
+[14:44:03]   [SCANNER] Forced symbol: HDFCBANK
+[14:44:03]   [SCANNER] Selected: ['HDFCBANK']
+[14:44:03] ════════════════════════════════════════════════════════════
+[14:44:03]   STEP 2 — FII / PCR / GIFT NIFTY
+[14:44:03] ════════════════════════════════════════════════════════════
+[14:44:18]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[14:44:18] ════════════════════════════════════════════════════════════
+[14:44:18]   PROCESSING — HDFCBANK
+[14:44:18] ════════════════════════════════════════════════════════════
+[14:44:18]   [IND] Computing indicators for HDFCBANK...
+[14:44:18]   [REGIME] Detecting regime...
+[14:44:19]   [LSTM] Running prediction...
+[14:44:20]   [LSTM] Failed: Exception encountered when calling Lambda.call().
+
+[1mWe could not automatically infer the shape of the Lambda's output. Please specify the `output_shape` argument for this Lambda layer.[0m
+
+Arguments received by Lambda.call():
+  • args=('<KerasTensor shape=(None, 60, 64), dtype=float32, sparse=False, ragged=False, name=keras_tensor_14>',)
+  • kwargs={'mask': 'None'} — neutral
+[14:44:20]   [XGB] Running prediction...
+[14:44:21]   [SENT] Fetching news sentiment...
+[14:44:25]   [ENSEMBLE] Scoring...
+[14:44:25]   [RESULT] HDFCBANK → NO FIRE ❌ | Confidence=54.0% | Direction=DOWN 📉
+[14:44:25] ════════════════════════════════════════════════════════════
+[14:44:25]   STEP 9 — EMAIL
+[14:44:25] ════════════════════════════════════════════════════════════
+[14:44:25]   [EMAIL] Sending NO TRADE — HDFCBANK: Regime allows trade, Confidence ≥ 100%
+[14:44:27]   ────────────────────────────────────────────────────────
+[14:44:27]   [DONE] Pipeline complete. 0 signal(s) fired.
+[14:44:27]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[14:44:27]   ────────────────────────────────────────────────────────
+[15:01:55]   [MODE] IMMEDIATE — running pipeline now
+[15:01:55] ════════════════════════════════════════════════════════════
+[15:01:55]   PIPELINE RUN  —  Monday, 01 Jun 2026  15:01 IST
+[15:01:55] ════════════════════════════════════════════════════════════
+[15:02:04]   [INIT] All modules loaded ✅
+[15:02:04] ════════════════════════════════════════════════════════════
+[15:02:04]   STEP 1 — STOCK SCANNER
+[15:02:04] ════════════════════════════════════════════════════════════
+[15:02:46]   [MODE] IMMEDIATE — running pipeline now
+[15:02:46]   [MODE] Forced symbol: HDFCBANK
+[15:02:46] ════════════════════════════════════════════════════════════
+[15:02:46]   PIPELINE RUN  —  Monday, 01 Jun 2026  15:02 IST
+[15:02:46] ════════════════════════════════════════════════════════════
+[15:02:54]   [INIT] All modules loaded ✅
+[15:02:54] ════════════════════════════════════════════════════════════
+[15:02:54]   STEP 1 — STOCK SCANNER
+[15:02:54] ════════════════════════════════════════════════════════════
+[15:03:08]   [SCANNER] Forced symbol: HDFCBANK
+[15:03:08]   [SCANNER] Selected: ['HDFCBANK']
+[15:03:08] ════════════════════════════════════════════════════════════
+[15:03:08]   STEP 2 — FII / PCR / GIFT NIFTY
+[15:03:08] ════════════════════════════════════════════════════════════
+[15:03:43]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[15:03:43] ════════════════════════════════════════════════════════════
+[15:03:43]   PROCESSING — HDFCBANK
+[15:03:43] ════════════════════════════════════════════════════════════
+[15:03:43]   [IND] Computing indicators for HDFCBANK...
+[15:03:47]   [REGIME] Detecting regime...
+[15:03:53]   [LSTM] Running prediction...
+[15:03:55]   [LSTM] Failed: Exception encountered when calling Lambda.call().
+
+[1mWe could not automatically infer the shape of the Lambda's output. Please specify the `output_shape` argument for this Lambda layer.[0m
+
+Arguments received by Lambda.call():
+  • args=('<KerasTensor shape=(None, 60, 64), dtype=float32, sparse=False, ragged=False, name=keras_tensor_14>',)
+  • kwargs={'mask': 'None'} — neutral
+[15:03:55]   [XGB] Running prediction...
+[15:03:55]   [SENT] Fetching news sentiment...
+[15:04:03]   [ENSEMBLE] Scoring...
+[15:04:03]   [RESULT] HDFCBANK → NO FIRE ❌ | Confidence=54.0% | Direction=DOWN 📉
+[15:04:03] ════════════════════════════════════════════════════════════
+[15:04:03]   STEP 9 — EMAIL
+[15:04:03] ════════════════════════════════════════════════════════════
+[15:04:03]   [EMAIL] Sending NO TRADE — HDFCBANK: Regime allows trade, Confidence ≥ 100%
+[15:04:08]   ────────────────────────────────────────────────────────
+[15:04:08]   [DONE] Pipeline complete. 0 signal(s) fired.
+[15:04:08]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[15:04:08]   ────────────────────────────────────────────────────────
+[16:51:09]   [MODE] IMMEDIATE — running pipeline now
+[16:51:09] ════════════════════════════════════════════════════════════
+[16:51:09]   PIPELINE RUN  —  Monday, 01 Jun 2026  16:51 IST
+[16:51:09] ════════════════════════════════════════════════════════════
+[16:51:18]   [INIT] All modules loaded ✅
+[16:51:18] ════════════════════════════════════════════════════════════
+[16:51:18]   STEP 1 — STOCK SCANNER
+[16:51:18] ════════════════════════════════════════════════════════════
+[16:54:40]   [SCANNER] Selected: ['MOTHERSON', 'ABFRL', 'NAUKRI']
+[16:54:40] ════════════════════════════════════════════════════════════
+[16:54:40]   STEP 2 — FII / PCR / GIFT NIFTY
+[16:54:40] ════════════════════════════════════════════════════════════
+[16:54:51]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[16:54:51] ════════════════════════════════════════════════════════════
+[16:54:51]   PROCESSING — MOTHERSON
+[16:54:51] ════════════════════════════════════════════════════════════
+[16:54:51]   [IND] Computing indicators for MOTHERSON...
+[16:54:52]   [REGIME] Detecting regime...
+[16:54:53]   [LSTM] Running prediction...
+[16:54:54]   [XGB] Running prediction...
+[16:54:54]   [SENT] Fetching news sentiment...
+[16:54:55]   [ENSEMBLE] Scoring...
+[16:54:55]   [RESULT] MOTHERSON → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[16:54:55] ════════════════════════════════════════════════════════════
+[16:54:55]   PROCESSING — ABFRL
+[16:54:55] ════════════════════════════════════════════════════════════
+[16:54:55]   [IND] Computing indicators for ABFRL...
+[16:54:55]   [REGIME] Detecting regime...
+[16:54:56]   [LSTM] Running prediction...
+[16:54:56]   [XGB] Running prediction...
+[16:54:56]   [SENT] Fetching news sentiment...
+[16:54:58]   [ENSEMBLE] Scoring...
+[16:54:58]   [RESULT] ABFRL → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[16:54:58] ════════════════════════════════════════════════════════════
+[16:54:58]   PROCESSING — NAUKRI
+[16:54:58] ════════════════════════════════════════════════════════════
+[16:54:58]   [IND] Computing indicators for NAUKRI...
+[16:54:58]   [REGIME] Detecting regime...
+[16:54:59]   [LSTM] Running prediction...
+[16:55:00]   [XGB] Running prediction...
+[16:55:00]   [SENT] Fetching news sentiment...
+[16:55:02]   [ENSEMBLE] Scoring...
+[16:55:02]   [RESULT] NAUKRI → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[16:55:02] ════════════════════════════════════════════════════════════
+[16:55:02]   STEP 9 — EMAIL
+[16:55:02] ════════════════════════════════════════════════════════════
+[16:55:02]   [EMAIL] Sending NO TRADE — MOTHERSON: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | ABFRL: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | NAUKRI: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile)
+[16:55:04]   ────────────────────────────────────────────────────────
+[16:55:04]   [DONE] Pipeline complete. 0 signal(s) fired.
+[16:55:04]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[16:55:04]   ────────────────────────────────────────────────────────
+[00:59:28]   [MODE] IMMEDIATE — running pipeline now
+[00:59:28] ════════════════════════════════════════════════════════════
+[00:59:28]   PIPELINE RUN  —  Tuesday, 02 Jun 2026  00:59 IST
+[00:59:28] ════════════════════════════════════════════════════════════
+[00:59:32]   [INIT] All modules loaded ✅
+[00:59:32]   [SKIP] Today is Tuesday — F&O expiry day. No trades.
+[01:01:40]   [MODE] IMMEDIATE — running pipeline now
+[01:01:40] ════════════════════════════════════════════════════════════
+[01:01:40]   PIPELINE RUN  —  Tuesday, 02 Jun 2026  01:01 IST
+[01:01:40] ════════════════════════════════════════════════════════════
+[01:01:44]   [INIT] All modules loaded ✅
+[01:01:44] ════════════════════════════════════════════════════════════
+[01:01:44]   STEP 1 — STOCK SCANNER
+[01:01:44] ════════════════════════════════════════════════════════════
+[01:05:04]   [SCANNER] Selected: ['MOTHERSON', 'ABFRL', 'NAUKRI']
+[01:05:04] ════════════════════════════════════════════════════════════
+[01:05:04]   STEP 2 — FII / PCR / GIFT NIFTY
+[01:05:04] ════════════════════════════════════════════════════════════
+[01:05:15]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[01:05:15] ════════════════════════════════════════════════════════════
+[01:05:15]   PROCESSING — MOTHERSON
+[01:05:15] ════════════════════════════════════════════════════════════
+[01:05:15]   [IND] Computing indicators for MOTHERSON...
+[01:05:15]   [REGIME] Detecting regime...
+[01:05:16]   [LGBM] Running prediction...
+[01:05:17]   [XGB] Running prediction...
+[01:05:17]   [SENT] Fetching news sentiment...
+[01:05:19]   [ENSEMBLE] Scoring...
+[01:05:19]   [RESULT] MOTHERSON → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[01:05:19] ════════════════════════════════════════════════════════════
+[01:05:19]   PROCESSING — ABFRL
+[01:05:19] ════════════════════════════════════════════════════════════
+[01:05:19]   [IND] Computing indicators for ABFRL...
+[01:05:19]   [REGIME] Detecting regime...
+[01:05:19]   [LGBM] Running prediction...
+[01:05:20]   [XGB] Running prediction...
+[01:05:20]   [SENT] Fetching news sentiment...
+[01:05:21]   [ENSEMBLE] Scoring...
+[01:05:21]   [RESULT] ABFRL → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[01:05:21] ════════════════════════════════════════════════════════════
+[01:05:21]   PROCESSING — NAUKRI
+[01:05:21] ════════════════════════════════════════════════════════════
+[01:05:21]   [IND] Computing indicators for NAUKRI...
+[01:05:22]   [REGIME] Detecting regime...
+[01:05:22]   [LGBM] Running prediction...
+[01:05:23]   [XGB] Running prediction...
+[01:05:23]   [SENT] Fetching news sentiment...
+[01:05:24]   [ENSEMBLE] Scoring...
+[01:05:24]   [RESULT] NAUKRI → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[01:05:24] ════════════════════════════════════════════════════════════
+[01:05:24]   STEP 9 — EMAIL
+[01:05:24] ════════════════════════════════════════════════════════════
+[01:05:24]   [EMAIL] Sending NO TRADE — MOTHERSON: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | ABFRL: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | NAUKRI: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile)
+[01:05:26]   ────────────────────────────────────────────────────────
+[01:05:26]   [DONE] Pipeline complete. 0 signal(s) fired.
+[01:05:26]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[01:05:26]   ────────────────────────────────────────────────────────
+[13:30:01]   [MODE] IMMEDIATE — running pipeline now
+[13:30:01] ════════════════════════════════════════════════════════════
+[13:30:01]   PIPELINE RUN  —  Tuesday, 02 Jun 2026  13:30 IST
+[13:30:01] ════════════════════════════════════════════════════════════
+[13:30:09]   [INIT] All modules loaded ✅
+[13:30:09] ════════════════════════════════════════════════════════════
+[13:30:09]   STEP 1 — STOCK SCANNER
+[13:30:09] ════════════════════════════════════════════════════════════
+[13:33:28]   [SCANNER] Selected: ['INOXWIND', 'GLENMARK', 'CHOLAFIN']
+[13:33:28] ════════════════════════════════════════════════════════════
+[13:33:28]   STEP 2 — FII / PCR / GIFT NIFTY
+[13:33:28] ════════════════════════════════════════════════════════════
+[13:33:39]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[13:33:39] ════════════════════════════════════════════════════════════
+[13:33:39]   PROCESSING — INOXWIND
+[13:33:39] ════════════════════════════════════════════════════════════
+[13:33:39]   [IND] Computing indicators for INOXWIND...
+[13:33:39]   [REGIME] Detecting regime...
+[13:33:40]   [LGBM] Running prediction...
+[13:33:41]   [XGB] Running prediction...
+[13:33:41]   [SENT] Fetching news sentiment...
+[13:33:42]   [ENSEMBLE] Scoring...
+[13:33:42]   [RESULT] INOXWIND → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[13:33:42] ════════════════════════════════════════════════════════════
+[13:33:42]   PROCESSING — GLENMARK
+[13:33:42] ════════════════════════════════════════════════════════════
+[13:33:42]   [IND] Computing indicators for GLENMARK...
+[13:33:43]   [REGIME] Detecting regime...
+[13:33:43]   [LGBM] Running prediction...
+[13:33:43]   [XGB] Running prediction...
+[13:33:44]   [SENT] Fetching news sentiment...
+[13:33:47]   [ENSEMBLE] Scoring...
+[13:33:47]   [RESULT] GLENMARK → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[13:33:47] ════════════════════════════════════════════════════════════
+[13:33:47]   PROCESSING — CHOLAFIN
+[13:33:47] ════════════════════════════════════════════════════════════
+[13:33:47]   [IND] Computing indicators for CHOLAFIN...
+[13:33:47]   [REGIME] Detecting regime...
+[13:33:48]   [LGBM] Running prediction...
+[13:33:48]   [XGB] Running prediction...
+[13:33:48]   [SENT] Fetching news sentiment...
+[13:33:49]   [ENSEMBLE] Scoring...
+[13:33:49]   [RESULT] CHOLAFIN → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[13:33:49] ════════════════════════════════════════════════════════════
+[13:33:49]   STEP 9 — EMAIL
+[13:33:49] ════════════════════════════════════════════════════════════
+[13:33:49]   [EMAIL] Sending NO TRADE — INOXWIND: Regime allows trade, Confidence ≥ 100%, Models agree, R:R ≥ 1.2, ATR > 0.3% (volatile) | GLENMARK: Regime allows trade, Confidence ≥ 100%, Models agree, R:R ≥ 1.2, ATR > 0.3% (volatile) | CHOLAFIN: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile)
+[13:33:52]   ────────────────────────────────────────────────────────
+[13:33:52]   [DONE] Pipeline complete. 0 signal(s) fired.
+[13:33:52]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[13:33:52]   ────────────────────────────────────────────────────────
+[13:45:27]   [MODE] IMMEDIATE — running pipeline now
+[13:45:27] ════════════════════════════════════════════════════════════
+[13:45:27]   PIPELINE RUN  —  Tuesday, 02 Jun 2026  13:45 IST
+[13:45:27] ════════════════════════════════════════════════════════════
+[13:45:48]   [INIT] All modules loaded ✅
+[13:45:48] ════════════════════════════════════════════════════════════
+[13:45:48]   STEP 1 — STOCK SCANNER
+[13:45:48] ════════════════════════════════════════════════════════════
+[13:49:13]   [SCANNER] Selected: ['INOXWIND', 'GLENMARK', 'CHOLAFIN']
+[13:49:13] ════════════════════════════════════════════════════════════
+[13:49:13]   STEP 2 — FII / PCR / GIFT NIFTY
+[13:49:13] ════════════════════════════════════════════════════════════
+[13:49:26]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[13:49:26] ════════════════════════════════════════════════════════════
+[13:49:26]   PROCESSING — INOXWIND
+[13:49:26] ════════════════════════════════════════════════════════════
+[13:49:26]   [IND] Computing indicators for INOXWIND...
+[13:49:26]   [REGIME] Detecting regime...
+[13:49:28]   [LGBM] Running prediction...
+[13:49:29]   [XGB] Running prediction...
+[13:49:29]   [SENT] Fetching news sentiment...
+[13:49:31]   [ENSEMBLE] Scoring...
+[13:49:31]   [RESULT] INOXWIND → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[13:49:31] ════════════════════════════════════════════════════════════
+[13:49:31]   PROCESSING — GLENMARK
+[13:49:31] ════════════════════════════════════════════════════════════
+[13:49:31]   [IND] Computing indicators for GLENMARK...
+[13:49:31]   [REGIME] Detecting regime...
+[13:49:32]   [LGBM] Running prediction...
+[13:49:32]   [XGB] Running prediction...
+[13:49:32]   [SENT] Fetching news sentiment...
+[13:49:36]   [ENSEMBLE] Scoring...
+[13:49:36]   [RESULT] GLENMARK → NO FIRE ❌ | Confidence=50.4% | Direction=DOWN 📉
+[13:49:36] ════════════════════════════════════════════════════════════
+[13:49:36]   PROCESSING — CHOLAFIN
+[13:49:36] ════════════════════════════════════════════════════════════
+[13:49:36]   [IND] Computing indicators for CHOLAFIN...
+[13:49:36]   [REGIME] Detecting regime...
+[13:49:37]   [LGBM] Running prediction...
+[13:49:37]   [XGB] Running prediction...
+[13:49:37]   [SENT] Fetching news sentiment...
+[13:49:39]   [ENSEMBLE] Scoring...
+[13:49:39]   [RESULT] CHOLAFIN → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[13:49:39] ════════════════════════════════════════════════════════════
+[13:49:39]   STEP 9 — EMAIL
+[13:49:39] ════════════════════════════════════════════════════════════
+[13:49:39]   [EMAIL] Sending NO TRADE — INOXWIND: Regime allows trade, Confidence ≥ 100%, Models agree, R:R ≥ 1.2, ATR > 0.3% (volatile) | GLENMARK: Regime allows trade, Confidence ≥ 100%, Models agree, R:R ≥ 1.2, ATR > 0.3% (volatile) | CHOLAFIN: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile)
+[13:49:41]   ────────────────────────────────────────────────────────
+[13:49:41]   [DONE] Pipeline complete. 0 signal(s) fired.
+[13:49:41]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[13:49:41]   ────────────────────────────────────────────────────────
+[15:00:09]   [MODE] IMMEDIATE — running pipeline now
+[15:00:09] ════════════════════════════════════════════════════════════
+[15:00:09]   PIPELINE RUN  —  Wednesday, 03 Jun 2026  15:00 IST
+[15:00:09] ════════════════════════════════════════════════════════════
+[15:00:12]   [INIT] All modules loaded ✅
+[15:00:12] ════════════════════════════════════════════════════════════
+[15:00:12]   STEP 1 — STOCK SCANNER
+[15:00:12] ════════════════════════════════════════════════════════════
+[15:03:32]   [SCANNER] Selected: ['NHPC', 'INOXWIND', 'GLENMARK']
+[15:03:32] ════════════════════════════════════════════════════════════
+[15:03:32]   STEP 2 — FII / PCR / GIFT NIFTY
+[15:03:32] ════════════════════════════════════════════════════════════
+[15:03:49]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[15:03:49] ════════════════════════════════════════════════════════════
+[15:03:49]   PROCESSING — NHPC
+[15:03:49] ════════════════════════════════════════════════════════════
+[15:03:49]   [IND] Computing indicators for NHPC...
+[15:03:49]   [REGIME] Detecting regime...
+[15:03:50]   [LGBM] Running prediction...
+[15:03:51]   [XGB] Running prediction...
+[15:03:51]   [SENT] Fetching news sentiment...
+[15:03:54]   [ENSEMBLE] Scoring...
+[15:03:54]   [RESULT] NHPC → NO FIRE ❌ | Confidence=54.5% | Direction=DOWN 📉
+[15:03:54] ════════════════════════════════════════════════════════════
+[15:03:54]   PROCESSING — INOXWIND
+[15:03:54] ════════════════════════════════════════════════════════════
+[15:03:54]   [IND] Computing indicators for INOXWIND...
+[15:03:54]   [REGIME] Detecting regime...
+[15:03:55]   [LGBM] Running prediction...
+[15:03:55]   [XGB] Running prediction...
+[15:03:55]   [SENT] Fetching news sentiment...
+[15:03:57]   [ENSEMBLE] Scoring...
+[15:03:57]   [RESULT] INOXWIND → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[15:03:57] ════════════════════════════════════════════════════════════
+[15:03:57]   PROCESSING — GLENMARK
+[15:03:57] ════════════════════════════════════════════════════════════
+[15:03:57]   [IND] Computing indicators for GLENMARK...
+[15:03:57]   [REGIME] Detecting regime...
+[15:03:57]   [LGBM] Running prediction...
+[15:03:58]   [XGB] Running prediction...
+[15:03:58]   [SENT] Fetching news sentiment...
+[15:03:59]   [ENSEMBLE] Scoring...
+[15:03:59]   [RESULT] GLENMARK → NO FIRE ❌ | Confidence=50.0% | Direction=DOWN 📉
+[15:03:59] ════════════════════════════════════════════════════════════
+[15:03:59]   STEP 9 — EMAIL
+[15:03:59] ════════════════════════════════════════════════════════════
+[15:03:59]   [EMAIL] Sending NO TRADE — NHPC: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | INOXWIND: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | GLENMARK: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile)
+[15:04:00]   ────────────────────────────────────────────────────────
+[15:04:00]   [DONE] Pipeline complete. 0 signal(s) fired.
+[15:04:00]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[15:04:00]   ────────────────────────────────────────────────────────
+[15:22:27]   [MODE] IMMEDIATE — running pipeline now
+[15:22:27] ════════════════════════════════════════════════════════════
+[15:22:27]   PIPELINE RUN  —  Wednesday, 03 Jun 2026  15:22 IST
+[15:22:27] ════════════════════════════════════════════════════════════
+[15:22:30]   [INIT] All modules loaded ✅
+[15:22:30] ════════════════════════════════════════════════════════════
+[15:22:30]   STEP 1 — STOCK SCANNER
+[15:22:30] ════════════════════════════════════════════════════════════
+[15:25:50]   [SCANNER] Selected: ['NHPC', 'INOXWIND', 'GLENMARK']
+[15:25:50] ════════════════════════════════════════════════════════════
+[15:25:50]   STEP 2 — FII / PCR / GIFT NIFTY
+[15:25:50] ════════════════════════════════════════════════════════════
+[15:26:02]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[15:26:02] ════════════════════════════════════════════════════════════
+[15:26:02]   PROCESSING — NHPC
+[15:26:02] ════════════════════════════════════════════════════════════
+[15:26:02]   [IND] Computing indicators for NHPC...
+[15:26:03]   [REGIME] Detecting regime...
+[15:26:03]   [LGBM] Running prediction...
+[15:26:04]   [XGB] Running prediction...
+[15:26:04]   [SENT] Fetching news sentiment...
+[15:26:08]   [ENSEMBLE] Scoring...
+[15:26:08]   [RESULT] NHPC → NO FIRE ❌ | Confidence=69.5% | Direction=DOWN 📉
+[15:26:08] ════════════════════════════════════════════════════════════
+[15:26:08]   PROCESSING — INOXWIND
+[15:26:08] ════════════════════════════════════════════════════════════
+[15:26:08]   [IND] Computing indicators for INOXWIND...
+[15:26:08]   [REGIME] Detecting regime...
+[15:26:09]   [LGBM] Running prediction...
+[15:26:09]   [XGB] Running prediction...
+[15:26:10]   [SENT] Fetching news sentiment...
+[15:26:11]   [ENSEMBLE] Scoring...
+[15:26:11]   [RESULT] INOXWIND → NO FIRE ❌ | Confidence=74.8% | Direction=DOWN 📉
+[15:26:11] ════════════════════════════════════════════════════════════
+[15:26:11]   PROCESSING — GLENMARK
+[15:26:11] ════════════════════════════════════════════════════════════
+[15:26:11]   [IND] Computing indicators for GLENMARK...
+[15:26:11]   [REGIME] Detecting regime...
+[15:26:12]   [LGBM] Running prediction...
+[15:26:12]   [XGB] Running prediction...
+[15:26:12]   [SENT] Fetching news sentiment...
+[15:26:13]   [ENSEMBLE] Scoring...
+[15:26:13]   [RESULT] GLENMARK → NO FIRE ❌ | Confidence=72.6% | Direction=DOWN 📉
+[15:26:13] ════════════════════════════════════════════════════════════
+[15:26:13]   STEP 9 — EMAIL
+[15:26:13] ════════════════════════════════════════════════════════════
+[15:26:13]   [EMAIL] Sending NO TRADE — NHPC: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | INOXWIND: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile) | GLENMARK: Regime allows trade, Confidence ≥ 100%, R:R ≥ 1.2, ATR > 0.3% (volatile)
+[15:26:15]   ────────────────────────────────────────────────────────
+[15:26:15]   [DONE] Pipeline complete. 0 signal(s) fired.
+[15:26:15]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[15:26:15]   ────────────────────────────────────────────────────────
+[15:29:20]   [MODE] IMMEDIATE — running pipeline now
+[15:29:20] ════════════════════════════════════════════════════════════
+[15:29:20]   PIPELINE RUN  —  Wednesday, 03 Jun 2026  15:29 IST
+[15:29:20] ════════════════════════════════════════════════════════════
+[15:29:23]   [INIT] All modules loaded ✅
+[15:29:23] ════════════════════════════════════════════════════════════
+[15:29:23]   STEP 1 — STOCK SCANNER
+[15:29:23] ════════════════════════════════════════════════════════════
+[15:33:15]   [SCANNER] Selected: ['NHPC', 'GLENMARK', 'VEDL']
+[15:33:15] ════════════════════════════════════════════════════════════
+[15:33:15]   STEP 2 — FII / PCR / GIFT NIFTY
+[15:33:15] ════════════════════════════════════════════════════════════
+[15:34:29]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[15:34:29] ════════════════════════════════════════════════════════════
+[15:34:29]   PROCESSING — NHPC
+[15:34:29] ════════════════════════════════════════════════════════════
+[15:34:29]   [IND] Computing indicators for NHPC...
+[15:34:34]   [REGIME] Detecting regime...
+[15:34:47]   [LGBM] Running prediction...
+[15:34:57]   [XGB] Running prediction...
+[15:34:57]   [SENT] Fetching news sentiment...
+[15:35:16]   [ENSEMBLE] Scoring...
+[15:35:16]   [RESULT] NHPC → NO FIRE ❌ | Confidence=51.6% | Direction=UP 📈
+[15:35:16] ════════════════════════════════════════════════════════════
+[15:35:16]   PROCESSING — GLENMARK
+[15:35:16] ════════════════════════════════════════════════════════════
+[15:35:16]   [IND] Computing indicators for GLENMARK...
+[15:35:16]   [REGIME] Detecting regime...
+[15:35:28]   [LGBM] Running prediction...
+[15:35:28]   [XGB] Running prediction...
+[15:35:28]   [SENT] Fetching news sentiment...
+[15:35:33]   [ENSEMBLE] Scoring...
+[15:35:33]   [RESULT] GLENMARK → NO FIRE ❌ | Confidence=56.3% | Direction=UP 📈
+[15:35:33] ════════════════════════════════════════════════════════════
+[15:35:33]   PROCESSING — VEDL
+[15:35:33] ════════════════════════════════════════════════════════════
+[15:35:33]   [IND] Computing indicators for VEDL...
+[15:35:33]   [REGIME] Detecting regime...
+[15:35:54]   [LGBM] Running prediction...
+[15:35:54]   [XGB] Running prediction...
+[15:35:54]   [SENT] Fetching news sentiment...
+[15:36:05]   [ENSEMBLE] Scoring...
+[15:36:05]   [RESULT] VEDL → NO FIRE ❌ | Confidence=56.4% | Direction=UP 📈
+[15:36:05] ════════════════════════════════════════════════════════════
+[15:36:05]   STEP 9 — EMAIL
+[15:36:05] ════════════════════════════════════════════════════════════
+[15:36:05]   [EMAIL] Sending NO TRADE — NHPC: Regime allows trade, Confidence ≥ 100%, Model agreement, R:R ≥ 1.2, ATR > 0.3% (volatile) | GLENMARK: Regime allows trade, Confidence ≥ 100%, Model agreement, R:R ≥ 1.2, ATR > 0.3% (volatile) | VEDL: Regime allows trade, Confidence ≥ 100%, Model agreement, R:R ≥ 1.2, ATR > 0.3% (volatile)
+[15:36:30]   ────────────────────────────────────────────────────────
+[15:36:30]   [DONE] Pipeline complete. 0 signal(s) fired.
+[15:36:30]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[15:36:30]   ────────────────────────────────────────────────────────
+[15:55:22]   [MODE] IMMEDIATE — running pipeline now
+[15:55:22] ════════════════════════════════════════════════════════════
+[15:55:22]   PIPELINE RUN  —  Wednesday, 03 Jun 2026  15:55 IST
+[15:55:22] ════════════════════════════════════════════════════════════
+[15:55:26]   [INIT] All modules loaded ✅
+[15:55:26] ════════════════════════════════════════════════════════════
+[15:55:26]   STEP 1 — STOCK SCANNER
+[15:55:26] ════════════════════════════════════════════════════════════
+[15:58:46]   [SCANNER] Selected: ['NHPC', 'INOXWIND', 'GLENMARK']
+[15:58:46] ════════════════════════════════════════════════════════════
+[15:58:46]   STEP 2 — FII / PCR / GIFT NIFTY
+[15:58:46] ════════════════════════════════════════════════════════════
+[15:58:56]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[15:58:56] ════════════════════════════════════════════════════════════
+[15:58:56]   PROCESSING — NHPC
+[15:58:56] ════════════════════════════════════════════════════════════
+[15:58:56]   [IND] Computing indicators for NHPC...
+[15:58:56]   [REGIME] Detecting regime...
+[15:58:57]   [LGBM] Running prediction...
+[15:58:58]   [XGB] Running prediction...
+[15:58:58]   [SENT] Fetching news sentiment...
+[15:59:02]   [ENSEMBLE] Scoring...
+[15:59:02]   [RESULT] NHPC → FIRE ✅ | Confidence=82.6% | Direction=DOWN 📉
+[15:59:02] ════════════════════════════════════════════════════════════
+[15:59:02]   PROCESSING — INOXWIND
+[15:59:02] ════════════════════════════════════════════════════════════
+[15:59:02]   [IND] Computing indicators for INOXWIND...
+[15:59:02]   [REGIME] Detecting regime...
+[15:59:02]   [LGBM] Running prediction...
+[15:59:02]   [XGB] Running prediction...
+[15:59:02]   [SENT] Fetching news sentiment...
+[15:59:04]   [ENSEMBLE] Scoring...
+[15:59:04]   [RESULT] INOXWIND → FIRE ✅ | Confidence=81.5% | Direction=DOWN 📉
+[15:59:04] ════════════════════════════════════════════════════════════
+[15:59:04]   PROCESSING — GLENMARK
+[15:59:04] ════════════════════════════════════════════════════════════
+[15:59:04]   [IND] Computing indicators for GLENMARK...
+[15:59:04]   [REGIME] Detecting regime...
+[15:59:04]   [LGBM] Running prediction...
+[15:59:05]   [XGB] Running prediction...
+[15:59:05]   [SENT] Fetching news sentiment...
+[15:59:06]   [ENSEMBLE] Scoring...
+[15:59:06]   [RESULT] GLENMARK → FIRE ✅ | Confidence=79.4% | Direction=DOWN 📉
+[15:59:06] ════════════════════════════════════════════════════════════
+[15:59:06]   STEP 9 — EMAIL
+[15:59:06] ════════════════════════════════════════════════════════════
+[15:59:06]   [EMAIL] Sending FIRE signal for NHPC...
+[15:59:09]   ────────────────────────────────────────────────────────
+[15:59:09]   [DONE] Pipeline complete. 3 signal(s) fired.
+[15:59:09]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[15:59:09]   ────────────────────────────────────────────────────────
+[16:04:24]   [MODE] IMMEDIATE — running pipeline now
+[16:04:24] ════════════════════════════════════════════════════════════
+[16:04:24]   PIPELINE RUN  —  Wednesday, 03 Jun 2026  16:04 IST
+[16:04:24] ════════════════════════════════════════════════════════════
+[16:04:27]   [INIT] All modules loaded ✅
+[16:04:27] ════════════════════════════════════════════════════════════
+[16:04:27]   STEP 1 — STOCK SCANNER
+[16:04:27] ════════════════════════════════════════════════════════════
+[16:07:45]   [SCANNER] Selected: ['NHPC', 'INOXWIND', 'GLENMARK']
+[16:07:45] ════════════════════════════════════════════════════════════
+[16:07:45]   STEP 2 — FII / PCR / GIFT NIFTY
+[16:07:45] ════════════════════════════════════════════════════════════
+[16:07:55]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[16:07:55] ════════════════════════════════════════════════════════════
+[16:07:55]   PROCESSING — NHPC
+[16:07:55] ════════════════════════════════════════════════════════════
+[16:07:55]   [IND] Computing indicators for NHPC...
+[16:07:55]   [REGIME] Detecting regime...
+[16:07:56]   [LGBM] Running prediction...
+[16:07:56]   [XGB] Running prediction...
+[16:07:56]   [SENT] Fetching news sentiment...
+[16:08:00]   [ENSEMBLE] Scoring...
+[16:08:00]   [RESULT] NHPC → FIRE ✅ | Confidence=82.6% | Direction=DOWN 📉
+[16:08:00] ════════════════════════════════════════════════════════════
+[16:08:00]   PROCESSING — INOXWIND
+[16:08:00] ════════════════════════════════════════════════════════════
+[16:08:00]   [IND] Computing indicators for INOXWIND...
+[16:08:00]   [REGIME] Detecting regime...
+[16:08:00]   [LGBM] Running prediction...
+[16:08:01]   [XGB] Running prediction...
+[16:08:01]   [SENT] Fetching news sentiment...
+[16:08:02]   [ENSEMBLE] Scoring...
+[16:08:02]   [RESULT] INOXWIND → FIRE ✅ | Confidence=81.5% | Direction=DOWN 📉
+[16:08:02] ════════════════════════════════════════════════════════════
+[16:08:02]   PROCESSING — GLENMARK
+[16:08:02] ════════════════════════════════════════════════════════════
+[16:08:02]   [IND] Computing indicators for GLENMARK...
+[16:08:02]   [REGIME] Detecting regime...
+[16:08:03]   [LGBM] Running prediction...
+[16:08:03]   [XGB] Running prediction...
+[16:08:03]   [SENT] Fetching news sentiment...
+[16:08:04]   [ENSEMBLE] Scoring...
+[16:08:04]   [RESULT] GLENMARK → FIRE ✅ | Confidence=79.4% | Direction=DOWN 📉
+[16:08:04] ════════════════════════════════════════════════════════════
+[16:08:04]   STEP 9 — EMAIL
+[16:08:04] ════════════════════════════════════════════════════════════
+[16:08:04]   [EMAIL] Sending FIRE signal for NHPC...
+[16:08:05]   ────────────────────────────────────────────────────────
+[16:08:05]   [DONE] Pipeline complete. 3 signal(s) fired.
+[16:08:05]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[16:08:05]   ────────────────────────────────────────────────────────
+[16:12:43]   [MODE] IMMEDIATE — running pipeline now
+[16:12:43] ════════════════════════════════════════════════════════════
+[16:12:43]   PIPELINE RUN  —  Wednesday, 03 Jun 2026  16:12 IST
+[16:12:43] ════════════════════════════════════════════════════════════
+[16:12:47]   [INIT] All modules loaded ✅
+[16:12:47] ════════════════════════════════════════════════════════════
+[16:12:47]   STEP 1 — STOCK SCANNER
+[16:12:47] ════════════════════════════════════════════════════════════
+[16:16:06]   [SCANNER] Selected: ['NHPC', 'INOXWIND', 'GLENMARK']
+[16:16:06] ════════════════════════════════════════════════════════════
+[16:16:06]   STEP 2 — FII / PCR / GIFT NIFTY
+[16:16:06] ════════════════════════════════════════════════════════════
+[16:16:14]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[16:16:14] ════════════════════════════════════════════════════════════
+[16:16:14]   PROCESSING — NHPC
+[16:16:14] ════════════════════════════════════════════════════════════
+[16:16:14]   [IND] Computing indicators for NHPC...
+[16:16:14]   [REGIME] Detecting regime...
+[16:16:15]   [LGBM] Running prediction...
+[16:16:16]   [XGB] Running prediction...
+[16:16:16]   [SENT] Fetching news sentiment...
+[16:16:20]   [ENSEMBLE] Scoring...
+[16:16:20]   [RESULT] NHPC → NO FIRE ❌ | Confidence=82.6% | Direction=DOWN 📉
+[16:16:20] ════════════════════════════════════════════════════════════
+[16:16:20]   PROCESSING — INOXWIND
+[16:16:20] ════════════════════════════════════════════════════════════
+[16:16:20]   [IND] Computing indicators for INOXWIND...
+[16:16:20]   [REGIME] Detecting regime...
+[16:16:20]   [LGBM] Running prediction...
+[16:16:21]   [XGB] Running prediction...
+[16:16:21]   [SENT] Fetching news sentiment...
+[16:16:22]   [ENSEMBLE] Scoring...
+[16:16:22]   [RESULT] INOXWIND → FIRE ✅ | Confidence=81.5% | Direction=DOWN 📉
+[16:16:22] ════════════════════════════════════════════════════════════
+[16:16:22]   PROCESSING — GLENMARK
+[16:16:22] ════════════════════════════════════════════════════════════
+[16:16:22]   [IND] Computing indicators for GLENMARK...
+[16:16:22]   [REGIME] Detecting regime...
+[16:16:23]   [LGBM] Running prediction...
+[16:16:23]   [XGB] Running prediction...
+[16:16:23]   [SENT] Fetching news sentiment...
+[16:16:24]   [ENSEMBLE] Scoring...
+[16:16:24]   [RESULT] GLENMARK → FIRE ✅ | Confidence=79.4% | Direction=DOWN 📉
+[16:16:24] ════════════════════════════════════════════════════════════
+[16:16:24]   STEP 9 — EMAIL
+[16:16:24] ════════════════════════════════════════════════════════════
+[16:16:24]   [EMAIL] Sending FIRE signal for INOXWIND...
+[16:16:25]   ────────────────────────────────────────────────────────
+[16:16:25]   [DONE] Pipeline complete. 2 signal(s) fired.
+[16:16:25]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[16:16:25]   ────────────────────────────────────────────────────────
+[13:00:22]   [MODE] IMMEDIATE — running pipeline now
+[13:00:22] ════════════════════════════════════════════════════════════
+[13:00:22]   PIPELINE RUN  —  Thursday, 04 Jun 2026  13:00 IST
+[13:00:22] ════════════════════════════════════════════════════════════
+[13:00:46]   [INIT] All modules loaded ✅
+[13:00:46] ════════════════════════════════════════════════════════════
+[13:00:46]   STEP 1 — STOCK SCANNER
+[13:00:46] ════════════════════════════════════════════════════════════
+[13:01:16]   [SKIP] Scanner returned no stocks
+[13:01:36]   [MODE] IMMEDIATE — running pipeline now
+[13:01:36] ════════════════════════════════════════════════════════════
+[13:01:36]   PIPELINE RUN  —  Thursday, 04 Jun 2026  13:01 IST
+[13:01:36] ════════════════════════════════════════════════════════════
+[13:01:40]   [INIT] All modules loaded ✅
+[13:01:40] ════════════════════════════════════════════════════════════
+[13:01:40]   STEP 1 — STOCK SCANNER
+[13:01:40] ════════════════════════════════════════════════════════════
+[13:05:19]   [SCANNER] Selected: ['GLENMARK', 'NHPC', 'INOXWIND']
+[13:05:19] ════════════════════════════════════════════════════════════
+[13:05:19]   STEP 2 — FII / PCR / GIFT NIFTY
+[13:05:19] ════════════════════════════════════════════════════════════
+[13:05:37]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[13:05:37] ════════════════════════════════════════════════════════════
+[13:05:37]   PROCESSING — GLENMARK
+[13:05:37] ════════════════════════════════════════════════════════════
+[13:05:37]   [IND] Computing indicators for GLENMARK...
+[13:05:38]   [REGIME] Detecting regime...
+[13:05:39]   [LGBM] Running prediction...
+[13:05:40]   [XGB] Running prediction...
+[13:05:41]   [SENT] Fetching news sentiment...
+[13:05:44]   [ENSEMBLE] Scoring...
+[13:05:45]   [RESULT] GLENMARK → NO FIRE ❌ | Confidence=55.8% | Direction=UP 📈
+[13:05:45] ════════════════════════════════════════════════════════════
+[13:05:45]   PROCESSING — NHPC
+[13:05:45] ════════════════════════════════════════════════════════════
+[13:05:45]   [IND] Computing indicators for NHPC...
+[13:05:45]   [REGIME] Detecting regime...
+[13:05:46]   [LGBM] Running prediction...
+[13:05:47]   [XGB] Running prediction...
+[13:05:47]   [SENT] Fetching news sentiment...
+[13:05:52]   [ENSEMBLE] Scoring...
+[13:05:52]   [RESULT] NHPC → NO FIRE ❌ | Confidence=52.6% | Direction=UP 📈
+[13:05:52] ════════════════════════════════════════════════════════════
+[13:05:52]   PROCESSING — INOXWIND
+[13:05:52] ════════════════════════════════════════════════════════════
+[13:05:52]   [IND] Computing indicators for INOXWIND...
+[13:05:52]   [REGIME] Detecting regime...
+[13:05:53]   [LGBM] Running prediction...
+[13:05:53]   [XGB] Running prediction...
+[13:05:53]   [SENT] Fetching news sentiment...
+[13:05:55]   [ENSEMBLE] Scoring...
+[13:05:55]   [RESULT] INOXWIND → NO FIRE ❌ | Confidence=61.3% | Direction=UP 📈
+[13:05:55] ════════════════════════════════════════════════════════════
+[13:05:55]   STEP 9 — EMAIL
+[13:05:55] ════════════════════════════════════════════════════════════
+[13:05:55]   [EMAIL] Sending NO TRADE — GLENMARK: Confidence ≥ 65%, Model agreement | NHPC: Confidence ≥ 65%, Model agreement | INOXWIND: Confidence ≥ 65%
+[13:05:57]   ────────────────────────────────────────────────────────
+[13:05:57]   [DONE] Pipeline complete. 0 signal(s) fired.
+[13:05:57]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[13:05:57]   ────────────────────────────────────────────────────────
+[13:08:13]   [MODE] IMMEDIATE — running pipeline now
+[13:08:13] ════════════════════════════════════════════════════════════
+[13:08:13]   PIPELINE RUN  —  Thursday, 04 Jun 2026  13:08 IST
+[13:08:13] ════════════════════════════════════════════════════════════
+[13:08:17]   [INIT] All modules loaded ✅
+[13:08:17] ════════════════════════════════════════════════════════════
+[13:08:17]   STEP 1 — STOCK SCANNER
+[13:08:17] ════════════════════════════════════════════════════════════
+[13:11:37]   [SCANNER] Selected: ['GLENMARK', 'NHPC', 'INOXWIND']
+[13:11:37] ════════════════════════════════════════════════════════════
+[13:11:37]   STEP 2 — FII / PCR / GIFT NIFTY
+[13:11:37] ════════════════════════════════════════════════════════════
+[13:11:50]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[13:11:50] ════════════════════════════════════════════════════════════
+[13:11:50]   PROCESSING — GLENMARK
+[13:11:50] ════════════════════════════════════════════════════════════
+[13:11:50]   [IND] Computing indicators for GLENMARK...
+[13:11:51]   [REGIME] Detecting regime...
+[13:11:51]   [LGBM] Running prediction...
+[13:11:53]   [XGB] Running prediction...
+[13:11:53]   [SENT] Fetching news sentiment...
+[13:11:55]   [ENSEMBLE] Scoring...
+[13:11:55]   [RESULT] GLENMARK → NO FIRE ❌ | Confidence=55.8% | Direction=UP 📈
+[13:11:55] ════════════════════════════════════════════════════════════
+[13:11:55]   PROCESSING — NHPC
+[13:11:55] ════════════════════════════════════════════════════════════
+[13:11:55]   [IND] Computing indicators for NHPC...
+[13:11:55]   [REGIME] Detecting regime...
+[13:11:56]   [LGBM] Running prediction...
+[13:11:57]   [XGB] Running prediction...
+[13:11:57]   [SENT] Fetching news sentiment...
+[13:12:02]   [ENSEMBLE] Scoring...
+[13:12:02]   [RESULT] NHPC → NO FIRE ❌ | Confidence=52.6% | Direction=UP 📈
+[13:12:02] ════════════════════════════════════════════════════════════
+[13:12:02]   PROCESSING — INOXWIND
+[13:12:02] ════════════════════════════════════════════════════════════
+[13:12:02]   [IND] Computing indicators for INOXWIND...
+[13:12:02]   [REGIME] Detecting regime...
+[13:12:03]   [LGBM] Running prediction...
+[13:12:04]   [XGB] Running prediction...
+[13:12:04]   [SENT] Fetching news sentiment...
+[13:12:06]   [ENSEMBLE] Scoring...
+[13:12:06]   [RESULT] INOXWIND → NO FIRE ❌ | Confidence=61.3% | Direction=UP 📈
+[13:12:06] ════════════════════════════════════════════════════════════
+[13:12:06]   STEP 9 — EMAIL
+[13:12:06] ════════════════════════════════════════════════════════════
+[13:12:06]   [EMAIL] Sending NO TRADE — GLENMARK: Confidence ≥ 65%, Model agreement | NHPC: Confidence ≥ 65%, Model agreement | INOXWIND: Confidence ≥ 65%
+[13:12:08]   ────────────────────────────────────────────────────────
+[13:12:08]   [DONE] Pipeline complete. 0 signal(s) fired.
+[13:12:08]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[13:12:08]   ────────────────────────────────────────────────────────
+[22:22:38]   [MODE] IMMEDIATE — running pipeline now
+[22:22:38] ════════════════════════════════════════════════════════════
+[22:22:38]   PIPELINE RUN  —  Saturday, 06 Jun 2026  22:22 IST
+[22:22:38] ════════════════════════════════════════════════════════════
+[22:23:02]   [INIT] All modules loaded ✅
+[22:23:02] ════════════════════════════════════════════════════════════
+[22:23:02]   STEP 1 — STOCK SCANNER
+[22:23:02] ════════════════════════════════════════════════════════════
+[22:23:08]   [SKIP] Scanner returned no stocks
+[14:03:31]   [MODE] IMMEDIATE — running pipeline now
+[14:03:31] ════════════════════════════════════════════════════════════
+[14:03:31]   PIPELINE RUN  —  Monday, 08 Jun 2026  14:03 IST
+[14:03:31] ════════════════════════════════════════════════════════════
+[14:03:57]   [MODE] IMMEDIATE — running pipeline now
+[14:03:57]   [MODE] Forced symbol: WIPRO
+[14:03:57] ════════════════════════════════════════════════════════════
+[14:03:57]   PIPELINE RUN  —  Monday, 08 Jun 2026  14:03 IST
+[14:03:57] ════════════════════════════════════════════════════════════
+[14:04:11]   [INIT] All modules loaded ✅
+[14:04:11] ════════════════════════════════════════════════════════════
+[14:04:11]   STEP 1 — STOCK SCANNER
+[14:04:11] ════════════════════════════════════════════════════════════
+[14:04:17]   [ERROR] Scanner failed: float() argument must be a string or a real number, not 'Series'
+[14:09:51]   [MODE] IMMEDIATE — running pipeline now
+[14:09:51]   [MODE] Forced symbol: WIPRO
+[14:09:51] ════════════════════════════════════════════════════════════
+[14:09:51]   PIPELINE RUN  —  Monday, 08 Jun 2026  14:09 IST
+[14:09:51] ════════════════════════════════════════════════════════════
+[14:09:57]   [INIT] All modules loaded ✅
+[14:09:57] ════════════════════════════════════════════════════════════
+[14:09:57]   STEP 1 — STOCK SCANNER
+[14:09:57] ════════════════════════════════════════════════════════════
+[14:10:00]   [ERROR] Scanner failed: float() argument must be a string or a real number, not 'Series'
+[21:52:44]   [MODE] IMMEDIATE — running pipeline now
+[21:52:44] ════════════════════════════════════════════════════════════
+[21:52:44]   PIPELINE RUN  —  Sunday, 14 Jun 2026  21:52 IST
+[21:52:44] ════════════════════════════════════════════════════════════
+[21:53:02]   [INIT] All modules loaded ✅
+[21:53:02] ════════════════════════════════════════════════════════════
+[21:53:02]   STEP 1 — STOCK SCANNER
+[21:53:02] ════════════════════════════════════════════════════════════
+[21:56:25]   [SCANNER] Selected: ['INOXWIND', 'CHOLAFIN', 'ONGC']
+[21:56:25] ════════════════════════════════════════════════════════════
+[21:56:25]   STEP 2 — FII / PCR / GIFT NIFTY
+[21:56:25] ════════════════════════════════════════════════════════════
+[21:56:33]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[21:56:33] ════════════════════════════════════════════════════════════
+[21:56:33]   PROCESSING — INOXWIND
+[21:56:33] ════════════════════════════════════════════════════════════
+[21:56:33]   [IND] Computing indicators for INOXWIND...
+[21:56:33]   [REGIME] Detecting regime...
+[21:56:34]   [LGBM] Running prediction...
+[21:56:35]   [XGB] Running prediction...
+[21:56:35]   [SENT] Fetching news sentiment...
+[21:56:36]   [ENSEMBLE] Scoring...
+[21:56:36]   [RESULT] INOXWIND → FIRE ✅ | Confidence=68.4% | Direction=DOWN 📉
+[21:56:36] ════════════════════════════════════════════════════════════
+[21:56:36]   PROCESSING — CHOLAFIN
+[21:56:36] ════════════════════════════════════════════════════════════
+[21:56:36]   [IND] Computing indicators for CHOLAFIN...
+[21:56:36]   [REGIME] Detecting regime...
+[21:56:37]   [LGBM] Running prediction...
+[21:56:38]   [XGB] Running prediction...
+[21:56:38]   [SENT] Fetching news sentiment...
+[21:56:40]   [ENSEMBLE] Scoring...
+[21:56:40]   [RESULT] CHOLAFIN → NO FIRE ❌ | Confidence=62.2% | Direction=UP 📈
+[21:56:40] ════════════════════════════════════════════════════════════
+[21:56:40]   PROCESSING — ONGC
+[21:56:40] ════════════════════════════════════════════════════════════
+[21:56:40]   [IND] Computing indicators for ONGC...
+[21:56:40]   [REGIME] Detecting regime...
+[21:56:40]   [LGBM] Running prediction...
+[21:56:41]   [XGB] Running prediction...
+[21:56:41]   [SENT] Fetching news sentiment...
+[21:56:43]   [ENSEMBLE] Scoring...
+[21:56:43]   [RESULT] ONGC → NO FIRE ❌ | Confidence=53.9% | Direction=UP 📈
+[21:56:43] ════════════════════════════════════════════════════════════
+[21:56:43]   STEP 9 — EMAIL
+[21:56:43] ════════════════════════════════════════════════════════════
+[21:56:43]   [EMAIL] Sending FIRE signal for INOXWIND...
+[21:56:44]   ────────────────────────────────────────────────────────
+[21:56:44]   [DONE] Pipeline complete. 1 signal(s) fired.
+[21:56:44]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[21:56:44]   ────────────────────────────────────────────────────────
+[22:10:27]   [MODE] IMMEDIATE — running pipeline now
+[22:10:27] ════════════════════════════════════════════════════════════
+[22:10:27]   PIPELINE RUN  —  Sunday, 14 Jun 2026  22:10 IST
+[22:10:27] ════════════════════════════════════════════════════════════
+[22:10:31]   [INIT] All modules loaded ✅
+[22:10:31] ════════════════════════════════════════════════════════════
+[22:10:31]   STEP 1 — STOCK SCANNER
+[22:10:31] ════════════════════════════════════════════════════════════
+[22:13:50]   [SCANNER] Selected: ['INOXWIND', 'CHOLAFIN', 'ONGC']
+[22:13:50] ════════════════════════════════════════════════════════════
+[22:13:50]   STEP 2 — FII / PCR / GIFT NIFTY
+[22:13:50] ════════════════════════════════════════════════════════════
+[22:13:59]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[22:13:59] ════════════════════════════════════════════════════════════
+[22:13:59]   PROCESSING — INOXWIND
+[22:13:59] ════════════════════════════════════════════════════════════
+[22:13:59]   [IND] Computing indicators for INOXWIND...
+[22:13:59]   [REGIME] Detecting regime...
+[22:14:00]   [LGBM] Running prediction...
+[22:14:01]   [XGB] Running prediction...
+[22:14:01]   [SENT] Fetching news sentiment...
+[22:14:03]   [ENSEMBLE] Scoring...
+[22:14:03]   [RESULT] INOXWIND → FIRE ✅ | Confidence=68.4% | Direction=DOWN 📉
+[22:14:03] ════════════════════════════════════════════════════════════
+[22:14:03]   PROCESSING — CHOLAFIN
+[22:14:03] ════════════════════════════════════════════════════════════
+[22:14:03]   [IND] Computing indicators for CHOLAFIN...
+[22:14:03]   [REGIME] Detecting regime...
+[22:14:04]   [LGBM] Running prediction...
+[22:14:04]   [XGB] Running prediction...
+[22:14:04]   [SENT] Fetching news sentiment...
+[22:14:06]   [ENSEMBLE] Scoring...
+[22:14:06]   [RESULT] CHOLAFIN → NO FIRE ❌ | Confidence=62.2% | Direction=UP 📈
+[22:14:06] ════════════════════════════════════════════════════════════
+[22:14:06]   PROCESSING — ONGC
+[22:14:06] ════════════════════════════════════════════════════════════
+[22:14:06]   [IND] Computing indicators for ONGC...
+[22:14:06]   [REGIME] Detecting regime...
+[22:14:07]   [LGBM] Running prediction...
+[22:14:07]   [XGB] Running prediction...
+[22:14:07]   [SENT] Fetching news sentiment...
+[22:14:08]   [ENSEMBLE] Scoring...
+[22:14:08]   [RESULT] ONGC → NO FIRE ❌ | Confidence=53.9% | Direction=UP 📈
+[22:14:08] ════════════════════════════════════════════════════════════
+[22:14:08]   STEP 9 — EMAIL
+[22:14:08] ════════════════════════════════════════════════════════════
+[22:14:08]   [EMAIL] Sending FIRE signal for INOXWIND...
+[22:14:11]   ────────────────────────────────────────────────────────
+[22:14:11]   [DONE] Pipeline complete. 1 signal(s) fired.
+[22:14:11]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[22:14:11]   ────────────────────────────────────────────────────────
+[22:37:58]   [MODE] IMMEDIATE — running pipeline now
+[22:37:58]   [MODE] Forced symbol: IFCI
+[22:37:58] ════════════════════════════════════════════════════════════
+[22:37:58]   PIPELINE RUN  —  Sunday, 14 Jun 2026  22:37 IST
+[22:37:58] ════════════════════════════════════════════════════════════
+[22:38:03]   [INIT] All modules loaded ✅
+[22:38:03] ════════════════════════════════════════════════════════════
+[22:38:03]   STEP 1 — STOCK SCANNER
+[22:38:03] ════════════════════════════════════════════════════════════
+[22:38:05]   [ERROR] Scanner failed: float() argument must be a string or a real number, not 'Series'
+[22:39:10]   [MODE] IMMEDIATE — running pipeline now
+[22:39:10]   [MODE] Forced symbol: NHPC
+[22:39:10] ════════════════════════════════════════════════════════════
+[22:39:10]   PIPELINE RUN  —  Sunday, 14 Jun 2026  22:39 IST
+[22:39:10] ════════════════════════════════════════════════════════════
+[22:39:15]   [INIT] All modules loaded ✅
+[22:39:15] ════════════════════════════════════════════════════════════
+[22:39:15]   STEP 1 — STOCK SCANNER
+[22:39:15] ════════════════════════════════════════════════════════════
+[22:39:16]   [ERROR] Scanner failed: float() argument must be a string or a real number, not 'Series'
+[22:39:33]   [MODE] IMMEDIATE — running pipeline now
+[22:39:33]   [MODE] Forced symbol: SUZLON
+[22:39:33] ════════════════════════════════════════════════════════════
+[22:39:33]   PIPELINE RUN  —  Sunday, 14 Jun 2026  22:39 IST
+[22:39:33] ════════════════════════════════════════════════════════════
+[22:39:38]   [INIT] All modules loaded ✅
+[22:39:38] ════════════════════════════════════════════════════════════
+[22:39:38]   STEP 1 — STOCK SCANNER
+[22:39:38] ════════════════════════════════════════════════════════════
+[22:39:39]   [ERROR] Scanner failed: float() argument must be a string or a real number, not 'Series'
+[22:39:58]   [MODE] IMMEDIATE — running pipeline now
+[22:39:58]   [MODE] Forced symbol: PNB
+[22:39:58] ════════════════════════════════════════════════════════════
+[22:39:58]   PIPELINE RUN  —  Sunday, 14 Jun 2026  22:39 IST
+[22:39:58] ════════════════════════════════════════════════════════════
+[22:40:03]   [INIT] All modules loaded ✅
+[22:40:03] ════════════════════════════════════════════════════════════
+[22:40:03]   STEP 1 — STOCK SCANNER
+[22:40:03] ════════════════════════════════════════════════════════════
+[22:40:04]   [ERROR] Scanner failed: float() argument must be a string or a real number, not 'Series'
+[22:40:29]   [MODE] IMMEDIATE — running pipeline now
+[22:40:29]   [MODE] Forced symbol: SAIL
+[22:40:29] ════════════════════════════════════════════════════════════
+[22:40:29]   PIPELINE RUN  —  Sunday, 14 Jun 2026  22:40 IST
+[22:40:29] ════════════════════════════════════════════════════════════
+[22:40:33]   [INIT] All modules loaded ✅
+[22:40:33] ════════════════════════════════════════════════════════════
+[22:40:33]   STEP 1 — STOCK SCANNER
+[22:40:33] ════════════════════════════════════════════════════════════
+[22:40:35]   [ERROR] Scanner failed: float() argument must be a string or a real number, not 'Series'
+[23:04:36]   [MODE] IMMEDIATE — running pipeline now
+[23:04:36]   [MODE] Forced symbol: SAIL
+[23:04:36] ════════════════════════════════════════════════════════════
+[23:04:36]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:04 IST
+[23:04:36] ════════════════════════════════════════════════════════════
+[23:04:41]   [INIT] All modules loaded ✅
+[23:04:41] ════════════════════════════════════════════════════════════
+[23:04:41]   STEP 1 — STOCK SCANNER
+[23:04:41] ════════════════════════════════════════════════════════════
+[23:04:42]   [SCANNER] Forced symbol: SAIL
+[23:04:42]   [SCANNER] Selected: ['SAIL']
+[23:04:42] ════════════════════════════════════════════════════════════
+[23:04:42]   STEP 2 — FII / PCR / GIFT NIFTY
+[23:04:42] ════════════════════════════════════════════════════════════
+[23:04:50]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[23:04:50] ════════════════════════════════════════════════════════════
+[23:04:50]   PROCESSING — SAIL
+[23:04:50] ════════════════════════════════════════════════════════════
+[23:04:50]   [IND] Computing indicators for SAIL...
+[23:04:51]   [REGIME] Detecting regime...
+[23:04:51]   [LGBM] Running prediction...
+[23:04:52]   [XGB] Running prediction...
+[23:04:52]   [SENT] Fetching news sentiment...
+[23:04:54]   [ENSEMBLE] Scoring...
+[23:04:54]   [RESULT] SAIL → FIRE ✅ | Confidence=62.6% | Direction=UP 📈
+[23:04:54] ════════════════════════════════════════════════════════════
+[23:04:54]   STEP 9 — EMAIL
+[23:04:54] ════════════════════════════════════════════════════════════
+[23:04:54]   [EMAIL] Sending FIRE signal for SAIL...
+[23:04:56]   ────────────────────────────────────────────────────────
+[23:04:56]   [DONE] Pipeline complete. 1 signal(s) fired.
+[23:04:56]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[23:04:56]   ────────────────────────────────────────────────────────
+[23:07:22]   [MODE] IMMEDIATE — running pipeline now
+[23:07:22]   [MODE] Forced symbol: PNB
+[23:07:22] ════════════════════════════════════════════════════════════
+[23:07:22]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:07 IST
+[23:07:22] ════════════════════════════════════════════════════════════
+[23:07:26]   [INIT] All modules loaded ✅
+[23:07:26] ════════════════════════════════════════════════════════════
+[23:07:26]   STEP 1 — STOCK SCANNER
+[23:07:26] ════════════════════════════════════════════════════════════
+[23:07:28]   [SCANNER] Forced symbol: PNB
+[23:07:28]   [SCANNER] Selected: ['PNB']
+[23:07:28] ════════════════════════════════════════════════════════════
+[23:07:28]   STEP 2 — FII / PCR / GIFT NIFTY
+[23:07:28] ════════════════════════════════════════════════════════════
+[23:07:36]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[23:07:36] ════════════════════════════════════════════════════════════
+[23:07:36]   PROCESSING — PNB
+[23:07:36] ════════════════════════════════════════════════════════════
+[23:07:36]   [IND] Computing indicators for PNB...
+[23:07:37]   [REGIME] Detecting regime...
+[23:07:38]   [LGBM] Running prediction...
+[23:07:41]   [XGB] Running prediction...
+[23:07:41]   [SENT] Fetching news sentiment...
+[23:07:42]   [ENSEMBLE] Scoring...
+[23:07:42]   [RESULT] PNB → NO FIRE ❌ | Confidence=62.5% | Direction=UP 📈
+[23:07:42] ════════════════════════════════════════════════════════════
+[23:07:42]   STEP 9 — EMAIL
+[23:07:42] ════════════════════════════════════════════════════════════
+[23:07:42]   [EMAIL] Sending NO TRADE — PNB: Regime allows trade, Confidence ≥ 100%
+[23:07:44]   ────────────────────────────────────────────────────────
+[23:07:44]   [DONE] Pipeline complete. 0 signal(s) fired.
+[23:07:44]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[23:07:44]   ────────────────────────────────────────────────────────
+[23:10:48]   [MODE] IMMEDIATE — running pipeline now
+[23:10:48]   [MODE] Forced symbol: SAIL
+[23:10:48] ════════════════════════════════════════════════════════════
+[23:10:48]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:10 IST
+[23:10:48] ════════════════════════════════════════════════════════════
+[23:10:54]   [MODE] IMMEDIATE — running pipeline now
+[23:10:54]   [MODE] Forced symbol: SUZLON
+[23:10:54] ════════════════════════════════════════════════════════════
+[23:10:54]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:10 IST
+[23:10:54] ════════════════════════════════════════════════════════════
+[23:10:58]   [INIT] All modules loaded ✅
+[23:10:58] ════════════════════════════════════════════════════════════
+[23:10:58]   STEP 1 — STOCK SCANNER
+[23:10:58] ════════════════════════════════════════════════════════════
+[23:10:59]   [SCANNER] Forced symbol: SUZLON
+[23:10:59]   [SCANNER] Selected: ['SUZLON']
+[23:10:59] ════════════════════════════════════════════════════════════
+[23:10:59]   STEP 2 — FII / PCR / GIFT NIFTY
+[23:10:59] ════════════════════════════════════════════════════════════
+[23:11:06]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[23:11:06] ════════════════════════════════════════════════════════════
+[23:11:06]   PROCESSING — SUZLON
+[23:11:06] ════════════════════════════════════════════════════════════
+[23:11:06]   [IND] Computing indicators for SUZLON...
+[23:11:06]   [REGIME] Detecting regime...
+[23:11:07]   [LGBM] Running prediction...
+[23:11:08]   [XGB] Running prediction...
+[23:11:08]   [SENT] Fetching news sentiment...
+[23:11:10]   [ENSEMBLE] Scoring...
+[23:11:10]   [RESULT] SUZLON → NO FIRE ❌ | Confidence=59.4% | Direction=UP 📈
+[23:11:10] ════════════════════════════════════════════════════════════
+[23:11:10]   STEP 9 — EMAIL
+[23:11:10] ════════════════════════════════════════════════════════════
+[23:11:10]   [EMAIL] Sending NO TRADE — SUZLON: Regime allows trade, Confidence ≥ 100%, Model agreement
+[23:11:12]   ────────────────────────────────────────────────────────
+[23:11:12]   [DONE] Pipeline complete. 0 signal(s) fired.
+[23:11:12]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[23:11:12]   ────────────────────────────────────────────────────────
+[23:12:16]   [MODE] IMMEDIATE — running pipeline now
+[23:12:16]   [MODE] Forced symbol: NHPC
+[23:12:16] ════════════════════════════════════════════════════════════
+[23:12:16]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:12 IST
+[23:12:16] ════════════════════════════════════════════════════════════
+[23:12:20]   [INIT] All modules loaded ✅
+[23:12:20] ════════════════════════════════════════════════════════════
+[23:12:20]   STEP 1 — STOCK SCANNER
+[23:12:20] ════════════════════════════════════════════════════════════
+[23:12:21]   [SCANNER] Forced symbol: NHPC
+[23:12:21]   [SCANNER] Selected: ['NHPC']
+[23:12:21] ════════════════════════════════════════════════════════════
+[23:12:21]   STEP 2 — FII / PCR / GIFT NIFTY
+[23:12:21] ════════════════════════════════════════════════════════════
+[23:12:27]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[23:12:27] ════════════════════════════════════════════════════════════
+[23:12:27]   PROCESSING — NHPC
+[23:12:27] ════════════════════════════════════════════════════════════
+[23:12:27]   [IND] Computing indicators for NHPC...
+[23:12:27]   [REGIME] Detecting regime...
+[23:12:28]   [LGBM] Running prediction...
+[23:12:29]   [XGB] Running prediction...
+[23:12:29]   [SENT] Fetching news sentiment...
+[23:12:31]   [ENSEMBLE] Scoring...
+[23:12:31]   [RESULT] NHPC → NO FIRE ❌ | Confidence=60.9% | Direction=UP 📈
+[23:12:31] ════════════════════════════════════════════════════════════
+[23:12:31]   STEP 9 — EMAIL
+[23:12:31] ════════════════════════════════════════════════════════════
+[23:12:31]   [EMAIL] Sending NO TRADE — NHPC: Confidence ≥ 62%, Model agreement
+[23:12:32]   ────────────────────────────────────────────────────────
+[23:12:32]   [DONE] Pipeline complete. 0 signal(s) fired.
+[23:12:32]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[23:12:32]   ────────────────────────────────────────────────────────
+[23:16:11]   [MODE] IMMEDIATE — running pipeline now
+[23:16:11]   [MODE] Forced symbol: ETERNAL
+[23:16:11] ════════════════════════════════════════════════════════════
+[23:16:11]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:16 IST
+[23:16:11] ════════════════════════════════════════════════════════════
+[23:16:15]   [INIT] All modules loaded ✅
+[23:16:15] ════════════════════════════════════════════════════════════
+[23:16:15]   STEP 1 — STOCK SCANNER
+[23:16:15] ════════════════════════════════════════════════════════════
+[23:16:16]   [SCANNER] Forced symbol: ETERNAL
+[23:16:16]   [SCANNER] Selected: ['ETERNAL']
+[23:16:16] ════════════════════════════════════════════════════════════
+[23:16:16]   STEP 2 — FII / PCR / GIFT NIFTY
+[23:16:16] ════════════════════════════════════════════════════════════
+[23:16:23]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[23:16:23] ════════════════════════════════════════════════════════════
+[23:16:23]   PROCESSING — ETERNAL
+[23:16:23] ════════════════════════════════════════════════════════════
+[23:16:23]   [IND] Computing indicators for ETERNAL...
+[23:16:23]   [REGIME] Detecting regime...
+[23:16:24]   [LGBM] Running prediction...
+[23:16:24]   [XGB] Running prediction...
+[23:16:24]   [SENT] Fetching news sentiment...
+[23:16:26]   [ENSEMBLE] Scoring...
+[23:16:26]   [RESULT] ETERNAL → NO FIRE ❌ | Confidence=65.5% | Direction=UP 📈
+[23:16:26] ════════════════════════════════════════════════════════════
+[23:16:26]   STEP 9 — EMAIL
+[23:16:26] ════════════════════════════════════════════════════════════
+[23:16:26]   [EMAIL] Sending NO TRADE — ETERNAL: Regime allows trade, Confidence ≥ 100%
+[23:16:28]   ────────────────────────────────────────────────────────
+[23:16:28]   [DONE] Pipeline complete. 0 signal(s) fired.
+[23:16:28]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[23:16:28]   ────────────────────────────────────────────────────────
+[23:23:00]   [MODE] IMMEDIATE — running pipeline now
+[23:23:00]   [MODE] Forced symbol: HDFCBANK
+[23:23:00] ════════════════════════════════════════════════════════════
+[23:23:00]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:23 IST
+[23:23:00] ════════════════════════════════════════════════════════════
+[23:23:07]   [INIT] All modules loaded ✅
+[23:23:07] ════════════════════════════════════════════════════════════
+[23:23:07]   STEP 1 — STOCK SCANNER
+[23:23:07] ════════════════════════════════════════════════════════════
+[23:23:08]   [SCANNER] Forced symbol: HDFCBANK
+[23:23:08]   [SCANNER] Selected: ['HDFCBANK']
+[23:23:08] ════════════════════════════════════════════════════════════
+[23:23:08]   STEP 2 — FII / PCR / GIFT NIFTY
+[23:23:08] ════════════════════════════════════════════════════════════
+[23:23:19]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[23:23:19] ════════════════════════════════════════════════════════════
+[23:23:19]   PROCESSING — HDFCBANK
+[23:23:19] ════════════════════════════════════════════════════════════
+[23:23:19]   [IND] Computing indicators for HDFCBANK...
+[23:23:19]   [REGIME] Detecting regime...
+[23:23:20]   [LGBM] Running prediction...
+[23:23:21]   [XGB] Running prediction...
+[23:23:22]   [SENT] Fetching news sentiment...
+[23:23:27]   [ENSEMBLE] Scoring...
+[23:23:27]   [RESULT] HDFCBANK → NO FIRE ❌ | Confidence=65.7% | Direction=UP 📈
+[23:23:27] ════════════════════════════════════════════════════════════
+[23:23:27]   STEP 9 — EMAIL
+[23:23:27] ════════════════════════════════════════════════════════════
+[23:23:27]   [EMAIL] Sending NO TRADE — HDFCBANK: Regime allows trade, Confidence ≥ 100%
+[23:23:30]   ────────────────────────────────────────────────────────
+[23:23:30]   [DONE] Pipeline complete. 0 signal(s) fired.
+[23:23:30]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[23:23:30]   ────────────────────────────────────────────────────────
+[23:24:07]   [MODE] IMMEDIATE — running pipeline now
+[23:24:07]   [MODE] Forced symbol: ONGC
+[23:24:07] ════════════════════════════════════════════════════════════
+[23:24:07]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:24 IST
+[23:24:07] ════════════════════════════════════════════════════════════
+[23:24:11]   [INIT] All modules loaded ✅
+[23:24:11] ════════════════════════════════════════════════════════════
+[23:24:11]   STEP 1 — STOCK SCANNER
+[23:24:11] ════════════════════════════════════════════════════════════
+[23:24:13]   [SCANNER] Forced symbol: ONGC
+[23:24:13]   [SCANNER] Selected: ['ONGC']
+[23:24:13] ════════════════════════════════════════════════════════════
+[23:24:13]   STEP 2 — FII / PCR / GIFT NIFTY
+[23:24:13] ════════════════════════════════════════════════════════════
+[23:24:21]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[23:24:21] ════════════════════════════════════════════════════════════
+[23:24:21]   PROCESSING — ONGC
+[23:24:21] ════════════════════════════════════════════════════════════
+[23:24:21]   [IND] Computing indicators for ONGC...
+[23:24:22]   [REGIME] Detecting regime...
+[23:24:22]   [LGBM] Running prediction...
+[23:24:23]   [XGB] Running prediction...
+[23:24:23]   [SENT] Fetching news sentiment...
+[23:24:25]   [ENSEMBLE] Scoring...
+[23:24:25]   [RESULT] ONGC → NO FIRE ❌ | Confidence=53.8% | Direction=UP 📈
+[23:24:25] ════════════════════════════════════════════════════════════
+[23:24:25]   STEP 9 — EMAIL
+[23:24:25] ════════════════════════════════════════════════════════════
+[23:24:25]   [EMAIL] Sending NO TRADE — ONGC: Confidence ≥ 62%
+[23:24:27]   ────────────────────────────────────────────────────────
+[23:24:27]   [DONE] Pipeline complete. 0 signal(s) fired.
+[23:24:27]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[23:24:27]   ────────────────────────────────────────────────────────
+[23:25:03]   [MODE] IMMEDIATE — running pipeline now
+[23:25:03]   [MODE] Forced symbol: CHOLAFIN
+[23:25:03] ════════════════════════════════════════════════════════════
+[23:25:03]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:25 IST
+[23:25:03] ════════════════════════════════════════════════════════════
+[23:25:09]   [INIT] All modules loaded ✅
+[23:25:09] ════════════════════════════════════════════════════════════
+[23:25:09]   STEP 1 — STOCK SCANNER
+[23:25:09] ════════════════════════════════════════════════════════════
+[23:25:10]   [SCANNER] Forced symbol: CHOLAFIN
+[23:25:10]   [SCANNER] Selected: ['CHOLAFIN']
+[23:25:10] ════════════════════════════════════════════════════════════
+[23:25:10]   STEP 2 — FII / PCR / GIFT NIFTY
+[23:25:10] ════════════════════════════════════════════════════════════
+[23:25:21]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[23:25:21] ════════════════════════════════════════════════════════════
+[23:25:21]   PROCESSING — CHOLAFIN
+[23:25:21] ════════════════════════════════════════════════════════════
+[23:25:21]   [IND] Computing indicators for CHOLAFIN...
+[23:25:21]   [REGIME] Detecting regime...
+[23:25:22]   [LGBM] Running prediction...
+[23:25:23]   [XGB] Running prediction...
+[23:25:23]   [SENT] Fetching news sentiment...
+[23:25:24]   [ENSEMBLE] Scoring...
+[23:25:24]   [RESULT] CHOLAFIN → NO FIRE ❌ | Confidence=60.8% | Direction=UP 📈
+[23:25:24] ════════════════════════════════════════════════════════════
+[23:25:24]   STEP 9 — EMAIL
+[23:25:24] ════════════════════════════════════════════════════════════
+[23:25:24]   [EMAIL] Sending NO TRADE — CHOLAFIN: Regime allows trade, Confidence ≥ 100%, Model agreement
+[23:25:25]   ────────────────────────────────────────────────────────
+[23:25:25]   [DONE] Pipeline complete. 0 signal(s) fired.
+[23:25:25]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[23:25:25]   ────────────────────────────────────────────────────────
+[23:25:45]   [MODE] IMMEDIATE — running pipeline now
+[23:25:45]   [MODE] Forced symbol: INOXWIND
+[23:25:45] ════════════════════════════════════════════════════════════
+[23:25:45]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:25 IST
+[23:25:45] ════════════════════════════════════════════════════════════
+[23:25:50]   [INIT] All modules loaded ✅
+[23:25:50] ════════════════════════════════════════════════════════════
+[23:25:50]   STEP 1 — STOCK SCANNER
+[23:25:50] ════════════════════════════════════════════════════════════
+[23:25:51]   [SCANNER] Forced symbol: INOXWIND
+[23:25:51]   [SCANNER] Selected: ['INOXWIND']
+[23:25:51] ════════════════════════════════════════════════════════════
+[23:25:51]   STEP 2 — FII / PCR / GIFT NIFTY
+[23:25:51] ════════════════════════════════════════════════════════════
+[23:25:57]   [FII] Score=-0.350  Signal=INSTITUTIONAL BEARISH 🔴
+[23:25:57] ════════════════════════════════════════════════════════════
+[23:25:57]   PROCESSING — INOXWIND
+[23:25:57] ════════════════════════════════════════════════════════════
+[23:25:57]   [IND] Computing indicators for INOXWIND...
+[23:25:58]   [REGIME] Detecting regime...
+[23:25:59]   [LGBM] Running prediction...
+[23:26:00]   [XGB] Running prediction...
+[23:26:00]   [SENT] Fetching news sentiment...
+[23:26:01]   [ENSEMBLE] Scoring...
+[23:26:01]   [RESULT] INOXWIND → FIRE ✅ | Confidence=68.5% | Direction=DOWN 📉
+[23:26:01] ════════════════════════════════════════════════════════════
+[23:26:01]   STEP 9 — EMAIL
+[23:26:01] ════════════════════════════════════════════════════════════
+[23:26:01]   [EMAIL] Sending FIRE signal for INOXWIND...
+[23:26:03]   ────────────────────────────────────────────────────────
+[23:26:03]   [DONE] Pipeline complete. 1 signal(s) fired.
+[23:26:03]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[23:26:03]   ────────────────────────────────────────────────────────
+[23:51:53]   [MODE] IMMEDIATE — running pipeline now
+[23:51:53]   [MODE] Forced symbol: ONGC
+[23:51:53] ════════════════════════════════════════════════════════════
+[23:51:53]   PIPELINE RUN  —  Sunday, 14 Jun 2026  23:51 IST
+[23:51:53] ════════════════════════════════════════════════════════════
+[23:51:59]   [INIT] All modules loaded ✅
+[23:51:59] ════════════════════════════════════════════════════════════
+[23:51:59]   STEP 1 — STOCK SCANNER
+[23:51:59] ════════════════════════════════════════════════════════════
+[23:52:00]   [SCANNER] Forced symbol: ONGC
+[23:52:00]   [SCANNER] Selected: ['ONGC']
+[23:52:00] ════════════════════════════════════════════════════════════
+[23:52:00]   STEP 2 — FII / PCR / GIFT NIFTY
+[23:52:00] ════════════════════════════════════════════════════════════
+[23:52:07]   [FII] Score=-0.200  Signal=MILD BEARISH 🟠
+[23:52:07] ════════════════════════════════════════════════════════════
+[23:52:07]   PROCESSING — ONGC
+[23:52:07] ════════════════════════════════════════════════════════════
+[23:52:07]   [IND] Computing indicators for ONGC...
+[23:52:07]   [REGIME] Detecting regime...
+[23:52:08]   [LGBM] Running prediction...
+[23:52:09]   [XGB] Running prediction...
+[23:52:09]   [SENT] Fetching news sentiment...
+[23:52:10]   [ENSEMBLE] Scoring...
+[23:52:10]   [RESULT] ONGC → NO FIRE ❌ | Confidence=54.5% | Direction=UP 📈
+[23:52:10] ════════════════════════════════════════════════════════════
+[23:52:10]   STEP 9 — EMAIL
+[23:52:10] ════════════════════════════════════════════════════════════
+[23:52:10]   [EMAIL] Sending NO TRADE — ONGC: Confidence ≥ 62%
+[23:52:12]   ────────────────────────────────────────────────────────
+[23:52:12]   [DONE] Pipeline complete. 0 signal(s) fired.
+[23:52:12]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[23:52:12]   ────────────────────────────────────────────────────────
+[22:29:41]   [MODE] IMMEDIATE — running pipeline now
+[22:29:41] ════════════════════════════════════════════════════════════
+[22:29:41]   PIPELINE RUN  —  Tuesday, 16 Jun 2026  22:29 IST
+[22:29:41] ════════════════════════════════════════════════════════════
+[22:30:04]   [INIT] All modules loaded ✅
+[22:30:04] ════════════════════════════════════════════════════════════
+[22:30:04]   STEP 1 — STOCK SCANNER
+[22:30:04] ════════════════════════════════════════════════════════════
+[22:33:29]   [SCANNER] Selected: ['DLF', 'CHOLAFIN', 'INOXWIND']
+[22:33:29] ════════════════════════════════════════════════════════════
+[22:33:29]   STEP 2 — FII / PCR / GIFT NIFTY
+[22:33:29] ════════════════════════════════════════════════════════════
+[22:33:41]   [FII] Score=-0.500  Signal=INSTITUTIONAL BEARISH 🔴
+[22:33:41] ════════════════════════════════════════════════════════════
+[22:33:41]   PROCESSING — DLF
+[22:33:41] ════════════════════════════════════════════════════════════
+[22:33:41]   [IND] Computing indicators for DLF...
+[22:33:41]   [REGIME] Detecting regime...
+[22:33:42]   [LGBM] Running prediction...
+[22:33:43]   [XGB] Running prediction...
+[22:33:44]   [SENT] Fetching news sentiment...
+[22:33:47]   [ENSEMBLE] Scoring...
+[22:33:47]   [RESULT] DLF → NO FIRE ❌ | Confidence=57.8% | Direction=UP 📈
+[22:33:47] ════════════════════════════════════════════════════════════
+[22:33:47]   PROCESSING — CHOLAFIN
+[22:33:47] ════════════════════════════════════════════════════════════
+[22:33:47]   [IND] Computing indicators for CHOLAFIN...
+[22:33:47]   [REGIME] Detecting regime...
+[22:33:48]   [LGBM] Running prediction...
+[22:33:48]   [XGB] Running prediction...
+[22:33:48]   [SENT] Fetching news sentiment...
+[22:33:50]   [ENSEMBLE] Scoring...
+[22:33:50]   [RESULT] CHOLAFIN → NO FIRE ❌ | Confidence=63.1% | Direction=UP 📈
+[22:33:50] ════════════════════════════════════════════════════════════
+[22:33:50]   PROCESSING — INOXWIND
+[22:33:50] ════════════════════════════════════════════════════════════
+[22:33:50]   [IND] Computing indicators for INOXWIND...
+[22:33:50]   [REGIME] Detecting regime...
+[22:33:50]   [LGBM] Running prediction...
+[22:33:51]   [XGB] Running prediction...
+[22:33:51]   [SENT] Fetching news sentiment...
+[22:33:52]   [ENSEMBLE] Scoring...
+[22:33:52]   [RESULT] INOXWIND → FIRE ✅ | Confidence=65.5% | Direction=UP 📈
+[22:33:52] ════════════════════════════════════════════════════════════
+[22:33:52]   STEP 9 — EMAIL
+[22:33:52] ════════════════════════════════════════════════════════════
+[22:33:52]   [EMAIL] Sending FIRE signal for INOXWIND...
+[22:33:54]   ────────────────────────────────────────────────────────
+[22:33:54]   [DONE] Pipeline complete. 1 signal(s) fired.
+[22:33:54]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[22:33:54]   ────────────────────────────────────────────────────────
+[02:19:02]   [MODE] IMMEDIATE — running pipeline now
+[02:19:02] ════════════════════════════════════════════════════════════
+[02:19:02]   PIPELINE RUN  —  Thursday, 18 Jun 2026  02:19 IST
+[02:19:02] ════════════════════════════════════════════════════════════
+[02:19:26]   [INIT] All modules loaded ✅
+[02:19:26] ════════════════════════════════════════════════════════════
+[02:19:26]   STEP 1 — STOCK SCANNER
+[02:19:26] ════════════════════════════════════════════════════════════
+[02:22:53]   [SCANNER] Selected: ['SUZLON', 'DEVYANI', 'INOXWIND']
+[02:22:53] ════════════════════════════════════════════════════════════
+[02:22:53]   STEP 2 — FII / PCR / GIFT NIFTY
+[02:22:53] ════════════════════════════════════════════════════════════
+[02:23:08]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[02:23:08] ════════════════════════════════════════════════════════════
+[02:23:08]   PROCESSING — SUZLON
+[02:23:08] ════════════════════════════════════════════════════════════
+[02:23:08]   [IND] Computing indicators for SUZLON...
+[02:23:08]   [REGIME] Detecting regime...
+[02:23:09]   [LGBM] Running prediction...
+[02:23:10]   [XGB] Running prediction...
+[02:23:11]   [SENT] Fetching news sentiment...
+[02:23:16]   [ENSEMBLE] Scoring...
+[02:23:16]   [RESULT] SUZLON → NO FIRE ❌ | Confidence=65.7% | Direction=UP 📈
+[02:23:16] ════════════════════════════════════════════════════════════
+[02:23:16]   PROCESSING — DEVYANI
+[02:23:16] ════════════════════════════════════════════════════════════
+[02:23:16]   [IND] Computing indicators for DEVYANI...
+[02:23:16]   [REGIME] Detecting regime...
+[02:23:17]   [LGBM] Running prediction...
+[02:23:18]   [XGB] Running prediction...
+[02:23:18]   [SENT] Fetching news sentiment...
+[02:23:23]   [ENSEMBLE] Scoring...
+[02:23:23]   [RESULT] DEVYANI → NO FIRE ❌ | Confidence=59.5% | Direction=UP 📈
+[02:23:23] ════════════════════════════════════════════════════════════
+[02:23:23]   PROCESSING — INOXWIND
+[02:23:23] ════════════════════════════════════════════════════════════
+[02:23:23]   [IND] Computing indicators for INOXWIND...
+[02:23:23]   [REGIME] Detecting regime...
+[02:23:23]   [LGBM] Running prediction...
+[02:23:25]   [XGB] Running prediction...
+[02:23:25]   [SENT] Fetching news sentiment...
+[02:23:27]   [ENSEMBLE] Scoring...
+[02:23:28]   [RESULT] INOXWIND → NO FIRE ❌ | Confidence=59.8% | Direction=UP 📈
+[02:23:28] ════════════════════════════════════════════════════════════
+[02:23:28]   STEP 9 — EMAIL
+[02:23:28] ════════════════════════════════════════════════════════════
+[02:23:28]   [EMAIL] Sending NO TRADE — SUZLON: Regime allows trade, Confidence ≥ 100% | DEVYANI: Regime allows trade, Confidence ≥ 100%, Model agreement | INOXWIND: Confidence ≥ 65%, Model agreement
+[02:23:30]   ────────────────────────────────────────────────────────
+[02:23:30]   [DONE] Pipeline complete. 0 signal(s) fired.
+[02:23:30]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[02:23:30]   ────────────────────────────────────────────────────────
+[00:47:54]   [MODE] IMMEDIATE — running pipeline now
+[00:47:54] ════════════════════════════════════════════════════════════
+[00:47:54]   PIPELINE RUN  —  Wednesday, 08 Jul 2026  00:47 IST
+[00:47:54] ════════════════════════════════════════════════════════════
+[00:48:18]   [INIT] All modules loaded ✅
+[00:48:18] ════════════════════════════════════════════════════════════
+[00:48:18]   STEP 1 — STOCK SCANNER
+[00:48:18] ════════════════════════════════════════════════════════════
+[00:51:43]   [SCANNER] Selected: ['MANAPPURAM', 'JUBLFOOD', 'INDUSINDBK']
+[00:51:43] ════════════════════════════════════════════════════════════
+[00:51:43]   STEP 2 — FII / PCR / GIFT NIFTY
+[00:51:43] ════════════════════════════════════════════════════════════
+[00:51:53]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[00:51:53] ════════════════════════════════════════════════════════════
+[00:51:53]   PROCESSING — MANAPPURAM
+[00:51:53] ════════════════════════════════════════════════════════════
+[00:51:53]   [IND] Computing indicators for MANAPPURAM...
+[00:51:53]   [REGIME] Detecting regime...
+[00:51:54]   [LGBM] Running prediction...
+[00:51:54]   [XGB] Running prediction...
+[00:51:55]   [SENT] Fetching news sentiment...
+[00:51:56]   [ENSEMBLE] Scoring...
+[00:51:56]   [RESULT] MANAPPURAM → NO FIRE ❌ | Confidence=60.0% | Direction=UP 📈
+[00:51:56] ════════════════════════════════════════════════════════════
+[00:51:56]   PROCESSING — JUBLFOOD
+[00:51:56] ════════════════════════════════════════════════════════════
+[00:51:56]   [IND] Computing indicators for JUBLFOOD...
+[00:51:56]   [REGIME] Detecting regime...
+[00:51:56]   [LGBM] Running prediction...
+[00:51:57]   [XGB] Running prediction...
+[00:51:57]   [SENT] Fetching news sentiment...
+[00:51:58]   [ENSEMBLE] Scoring...
+[00:51:58]   [RESULT] JUBLFOOD → NO FIRE ❌ | Confidence=62.2% | Direction=UP 📈
+[00:51:58] ════════════════════════════════════════════════════════════
+[00:51:58]   PROCESSING — INDUSINDBK
+[00:51:58] ════════════════════════════════════════════════════════════
+[00:51:58]   [IND] Computing indicators for INDUSINDBK...
+[00:51:58]   [REGIME] Detecting regime...
+[00:51:58]   [LGBM] Running prediction...
+[00:51:59]   [XGB] Running prediction...
+[00:51:59]   [SENT] Fetching news sentiment...
+[00:52:02]   [ENSEMBLE] Scoring...
+[00:52:02]   [RESULT] INDUSINDBK → NO FIRE ❌ | Confidence=50.4% | Direction=UP 📈
+[00:52:02] ════════════════════════════════════════════════════════════
+[00:52:02]   STEP 9 — EMAIL
+[00:52:02] ════════════════════════════════════════════════════════════
+[00:52:02]   [EMAIL] Sending NO TRADE — MANAPPURAM: Regime allows trade, Confidence ≥ 100% | JUBLFOOD: Regime allows trade, Confidence ≥ 100% | INDUSINDBK: Confidence ≥ 62%, Model agreement
+[00:52:03]   ────────────────────────────────────────────────────────
+[00:52:03]   [DONE] Pipeline complete. 0 signal(s) fired.
+[00:52:03]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[00:52:03]   ────────────────────────────────────────────────────────
+[01:49:28]   [MODE] IMMEDIATE — running pipeline now
+[01:49:28] ════════════════════════════════════════════════════════════
+[01:49:28]   PIPELINE RUN  —  Wednesday, 08 Jul 2026  01:49 IST
+[01:49:28] ════════════════════════════════════════════════════════════
+[01:49:32]   [INIT] All modules loaded ✅
+[01:49:32] ════════════════════════════════════════════════════════════
+[01:49:32]   STEP 1 — STOCK SCANNER
+[01:49:32] ════════════════════════════════════════════════════════════
+[01:52:50]   [SCANNER] Selected: ['MANAPPURAM', 'JUBLFOOD', 'INDUSINDBK', 'ABFRL', 'BHEL', 'HUDCO', 'HCLTECH', 'MUTHOOTFIN', 'SUZLON', 'APOLLOTYRE']
+[01:52:50] ════════════════════════════════════════════════════════════
+[01:52:50]   STEP 2 — FII / PCR / GIFT NIFTY
+[01:52:50] ════════════════════════════════════════════════════════════
+[01:52:58]   [FII] Score=+0.000  Signal=NEUTRAL ↔
+[01:52:58] ════════════════════════════════════════════════════════════
+[01:52:58]   PROCESSING — MANAPPURAM
+[01:52:58] ════════════════════════════════════════════════════════════
+[01:52:58]   [IND] Computing indicators for MANAPPURAM...
+[01:52:58]   [REGIME] Detecting regime...
+[01:52:59]   [LGBM] Running prediction...
+[01:52:59]   [XGB] Running prediction...
+[01:53:00]   [SENT] Fetching news sentiment...
+[01:53:01]   [ENSEMBLE] Scoring...
+[01:53:01]   [RESULT] MANAPPURAM → NO FIRE ❌ | Confidence=60.0% | Direction=UP 📈
+[01:53:01] ════════════════════════════════════════════════════════════
+[01:53:01]   PROCESSING — JUBLFOOD
+[01:53:01] ════════════════════════════════════════════════════════════
+[01:53:01]   [IND] Computing indicators for JUBLFOOD...
+[01:53:01]   [REGIME] Detecting regime...
+[01:53:01]   [LGBM] Running prediction...
+[01:53:02]   [XGB] Running prediction...
+[01:53:02]   [SENT] Fetching news sentiment...
+[01:53:03]   [ENSEMBLE] Scoring...
+[01:53:03]   [RESULT] JUBLFOOD → NO FIRE ❌ | Confidence=62.2% | Direction=UP 📈
+[01:53:03] ════════════════════════════════════════════════════════════
+[01:53:03]   PROCESSING — INDUSINDBK
+[01:53:03] ════════════════════════════════════════════════════════════
+[01:53:03]   [IND] Computing indicators for INDUSINDBK...
+[01:53:03]   [REGIME] Detecting regime...
+[01:53:04]   [LGBM] Running prediction...
+[01:53:04]   [XGB] Running prediction...
+[01:53:04]   [SENT] Fetching news sentiment...
+[01:53:07]   [ENSEMBLE] Scoring...
+[01:53:07]   [RESULT] INDUSINDBK → NO FIRE ❌ | Confidence=50.4% | Direction=UP 📈
+[01:53:07] ════════════════════════════════════════════════════════════
+[01:53:07]   PROCESSING — ABFRL
+[01:53:07] ════════════════════════════════════════════════════════════
+[01:53:07]   [IND] Computing indicators for ABFRL...
+[01:53:07]   [REGIME] Detecting regime...
+[01:53:07]   [LGBM] Running prediction...
+[01:53:08]   [XGB] Running prediction...
+[01:53:08]   [SENT] Fetching news sentiment...
+[01:53:09]   [ENSEMBLE] Scoring...
+[01:53:09]   [RESULT] ABFRL → NO FIRE ❌ | Confidence=52.6% | Direction=UP 📈
+[01:53:09] ════════════════════════════════════════════════════════════
+[01:53:09]   PROCESSING — BHEL
+[01:53:09] ════════════════════════════════════════════════════════════
+[01:53:09]   [IND] Computing indicators for BHEL...
+[01:53:09]   [REGIME] Detecting regime...
+[01:53:10]   [LGBM] Running prediction...
+[01:53:10]   [XGB] Running prediction...
+[01:53:10]   [SENT] Fetching news sentiment...
+[01:53:11]   [ENSEMBLE] Scoring...
+[01:53:11]   [RESULT] BHEL → NO FIRE ❌ | Confidence=62.8% | Direction=UP 📈
+[01:53:11] ════════════════════════════════════════════════════════════
+[01:53:11]   PROCESSING — HUDCO
+[01:53:11] ════════════════════════════════════════════════════════════
+[01:53:11]   [IND] Computing indicators for HUDCO...
+[01:53:11]   [REGIME] Detecting regime...
+[01:53:12]   [LGBM] Running prediction...
+[01:53:12]   [XGB] Running prediction...
+[01:53:12]   [SENT] Fetching news sentiment...
+[01:53:13]   [ENSEMBLE] Scoring...
+[01:53:13]   [RESULT] HUDCO → NO FIRE ❌ | Confidence=56.1% | Direction=UP 📈
+[01:53:13] ════════════════════════════════════════════════════════════
+[01:53:13]   PROCESSING — HCLTECH
+[01:53:14] ════════════════════════════════════════════════════════════
+[01:53:14]   [IND] Computing indicators for HCLTECH...
+[01:53:14]   [REGIME] Detecting regime...
+[01:53:14]   [LGBM] Running prediction...
+[01:53:14]   [XGB] Running prediction...
+[01:53:14]   [SENT] Fetching news sentiment...
+[01:53:17]   [ENSEMBLE] Scoring...
+[01:53:17]   [RESULT] HCLTECH → NO FIRE ❌ | Confidence=60.9% | Direction=UP 📈
+[01:53:17] ════════════════════════════════════════════════════════════
+[01:53:17]   PROCESSING — MUTHOOTFIN
+[01:53:17] ════════════════════════════════════════════════════════════
+[01:53:17]   [IND] Computing indicators for MUTHOOTFIN...
+[01:53:18]   [REGIME] Detecting regime...
+[01:53:18]   [LGBM] Running prediction...
+[01:53:18]   [XGB] Running prediction...
+[01:53:18]   [SENT] Fetching news sentiment...
+[01:53:20]   [ENSEMBLE] Scoring...
+[01:53:20]   [RESULT] MUTHOOTFIN → NO FIRE ❌ | Confidence=66.5% | Direction=DOWN 📉
+[01:53:20] ════════════════════════════════════════════════════════════
+[01:53:20]   PROCESSING — SUZLON
+[01:53:20] ════════════════════════════════════════════════════════════
+[01:53:20]   [IND] Computing indicators for SUZLON...
+[01:53:20]   [REGIME] Detecting regime...
+[01:53:20]   [LGBM] Running prediction...
+[01:53:20]   [XGB] Running prediction...
+[01:53:21]   [SENT] Fetching news sentiment...
+[01:53:22]   [ENSEMBLE] Scoring...
+[01:53:22]   [RESULT] SUZLON → NO FIRE ❌ | Confidence=56.6% | Direction=UP 📈
+[01:53:22] ════════════════════════════════════════════════════════════
+[01:53:22]   PROCESSING — APOLLOTYRE
+[01:53:22] ════════════════════════════════════════════════════════════
+[01:53:22]   [IND] Computing indicators for APOLLOTYRE...
+[01:53:22]   [REGIME] Detecting regime...
+[01:53:22]   [LGBM] Running prediction...
+[01:53:23]   [XGB] Running prediction...
+[01:53:23]   [SENT] Fetching news sentiment...
+[01:53:24]   [ENSEMBLE] Scoring...
+[01:53:24]   [RESULT] APOLLOTYRE → NO FIRE ❌ | Confidence=61.8% | Direction=UP 📈
+[01:53:24] ════════════════════════════════════════════════════════════
+[01:53:24]   STEP 9 — EMAIL
+[01:53:24] ════════════════════════════════════════════════════════════
+[01:53:24]   [EMAIL] Sending NO TRADE — MANAPPURAM: Regime allows trade, Confidence ≥ 100% | JUBLFOOD: Regime allows trade, Confidence ≥ 100% | INDUSINDBK: Confidence ≥ 62%, Model agreement | ABFRL: Regime allows trade, Confidence ≥ 100%, Model agreement | BHEL: Confidence ≥ 65% | HUDCO: Regime allows trade, Confidence ≥ 100%, Model agreement | HCLTECH: Confidence ≥ 65% | MUTHOOTFIN: Regime allows trade, Confidence ≥ 100% | SUZLON: Regime allows trade, Confidence ≥ 100% | APOLLOTYRE: Confidence ≥ 62%
+[01:53:26]   ────────────────────────────────────────────────────────
+[01:53:26]   [DONE] Pipeline complete. 0 signal(s) fired.
+[01:53:26]   [LOG]  Saved to c:\Users\KIIT0001\Desktop\stockbasket2\stock_predictor\logs\daily_run.log
+[01:53:26]   ────────────────────────────────────────────────────────
